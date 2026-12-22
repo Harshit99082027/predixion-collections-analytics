@@ -1,0 +1,4 @@
+segment,cure_rate_1_30_to_current_pct,cure_rate_31_60_to_current_pct,cure_rate_61_90_to_current_pct,roll_forward_1_30_to_31plus_pct,roll_forward_31_60_to_61plus_pct,roll_to_90plus_from_61_90_pct,stay_90plus_pct
+All,51.61,23.96,6.94,21.91,33.62,40.51,83.36
+Salaried,57.89,30.52,10.26,18.39,27.65,33.92,78.02
+Self-employed,44.28,18.64,4.76,26.02,38.45,44.83,85.58
