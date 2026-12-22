@@ -1,0 +1,5 @@
+bucket,accounts,ptp_rate_pct,recovered_lakh,kept_rate_pct
+1-30 DPD,4985,37.2,647.8,63.1
+31-60 DPD,3226,29.2,258.6,49.5
+61-90 DPD,2194,21.9,95.5,35.0
+90+ DPD,1595,14.9,32.7,21.9
