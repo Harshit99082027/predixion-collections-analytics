@@ -46,4 +46,4 @@ on book across five DPD buckets.
 - roll_cure_summary.csv: cure and roll-forward rates by segment.
 - vintage_curve_90plus.csv: percent ever 90+ DPD by MOB 3, 6, 9 per vintage.
 - product_90plus_summary.csv: product-level 90+ incidence by MOB 9.
-- simulated_loan_panel_sample.csv: the simulated loan-month panel.
+- simulated_loan_panel_sample.csv: 2,000-row extract of the simulated loan-month panel (full 180,000-row panel regenerates when the script runs).

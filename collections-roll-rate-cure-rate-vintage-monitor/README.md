@@ -60,4 +60,4 @@ or one EMI paid, and whether restructured accounts are excluded."
 - findings.md: full findings with computed numbers.
 - roll_rate_matrix_pct.csv, roll_cure_summary.csv,
   vintage_curve_90plus.csv, product_90plus_summary.csv: summary outputs.
-- simulated_loan_panel_sample.csv: simulated loan-month panel.
+- simulated_loan_panel_sample.csv: 2,000-row extract of the simulated loan-month panel (full 180,000-row panel regenerates when the script runs).

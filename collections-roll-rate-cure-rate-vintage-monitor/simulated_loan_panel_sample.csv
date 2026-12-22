@@ -1,0 +1,2001 @@
+loan_id,vintage,segment,product,principal_inr,mob,bucket,next_bucket
+1,2025-02,Self-employed,Credit card,72600.0,0,Current,Current
+1,2025-02,Self-employed,Credit card,72600.0,1,Current,Current
+1,2025-02,Self-employed,Credit card,72600.0,2,Current,Current
+1,2025-02,Self-employed,Credit card,72600.0,3,Current,Current
+1,2025-02,Self-employed,Credit card,72600.0,4,Current,Current
+1,2025-02,Self-employed,Credit card,72600.0,5,Current,Current
+1,2025-02,Self-employed,Credit card,72600.0,6,Current,Current
+1,2025-02,Self-employed,Credit card,72600.0,7,Current,Current
+1,2025-02,Self-employed,Credit card,72600.0,8,Current,Current
+1,2025-02,Self-employed,Credit card,72600.0,9,Current,
+2,2025-10,Salaried,Personal loan,105200.0,0,Current,Current
+2,2025-10,Salaried,Personal loan,105200.0,1,Current,Current
+2,2025-10,Salaried,Personal loan,105200.0,2,Current,1-30 DPD
+2,2025-10,Salaried,Personal loan,105200.0,3,1-30 DPD,Current
+2,2025-10,Salaried,Personal loan,105200.0,4,Current,Current
+2,2025-10,Salaried,Personal loan,105200.0,5,Current,Current
+2,2025-10,Salaried,Personal loan,105200.0,6,Current,Current
+2,2025-10,Salaried,Personal loan,105200.0,7,Current,Current
+2,2025-10,Salaried,Personal loan,105200.0,8,Current,Current
+2,2025-10,Salaried,Personal loan,105200.0,9,Current,
+3,2025-08,Salaried,Personal loan,146800.0,0,Current,Current
+3,2025-08,Salaried,Personal loan,146800.0,1,Current,Current
+3,2025-08,Salaried,Personal loan,146800.0,2,Current,Current
+3,2025-08,Salaried,Personal loan,146800.0,3,Current,Current
+3,2025-08,Salaried,Personal loan,146800.0,4,Current,Current
+3,2025-08,Salaried,Personal loan,146800.0,5,Current,Current
+3,2025-08,Salaried,Personal loan,146800.0,6,Current,Current
+3,2025-08,Salaried,Personal loan,146800.0,7,Current,Current
+3,2025-08,Salaried,Personal loan,146800.0,8,Current,Current
+3,2025-08,Salaried,Personal loan,146800.0,9,Current,
+4,2025-06,Salaried,Personal loan,206500.0,0,Current,Current
+4,2025-06,Salaried,Personal loan,206500.0,1,Current,Current
+4,2025-06,Salaried,Personal loan,206500.0,2,Current,Current
+4,2025-06,Salaried,Personal loan,206500.0,3,Current,Current
+4,2025-06,Salaried,Personal loan,206500.0,4,Current,Current
+4,2025-06,Salaried,Personal loan,206500.0,5,Current,Current
+4,2025-06,Salaried,Personal loan,206500.0,6,Current,Current
+4,2025-06,Salaried,Personal loan,206500.0,7,Current,Current
+4,2025-06,Salaried,Personal loan,206500.0,8,Current,Current
+4,2025-06,Salaried,Personal loan,206500.0,9,Current,
+5,2025-06,Salaried,Personal loan,200300.0,0,Current,Current
+5,2025-06,Salaried,Personal loan,200300.0,1,Current,Current
+5,2025-06,Salaried,Personal loan,200300.0,2,Current,Current
+5,2025-06,Salaried,Personal loan,200300.0,3,Current,Current
+5,2025-06,Salaried,Personal loan,200300.0,4,Current,Current
+5,2025-06,Salaried,Personal loan,200300.0,5,Current,Current
+5,2025-06,Salaried,Personal loan,200300.0,6,Current,Current
+5,2025-06,Salaried,Personal loan,200300.0,7,Current,Current
+5,2025-06,Salaried,Personal loan,200300.0,8,Current,Current
+5,2025-06,Salaried,Personal loan,200300.0,9,Current,
+6,2025-11,Self-employed,Personal loan,132000.0,0,Current,Current
+6,2025-11,Self-employed,Personal loan,132000.0,1,Current,Current
+6,2025-11,Self-employed,Personal loan,132000.0,2,Current,Current
+6,2025-11,Self-employed,Personal loan,132000.0,3,Current,Current
+6,2025-11,Self-employed,Personal loan,132000.0,4,Current,Current
+6,2025-11,Self-employed,Personal loan,132000.0,5,Current,Current
+6,2025-11,Self-employed,Personal loan,132000.0,6,Current,Current
+6,2025-11,Self-employed,Personal loan,132000.0,7,Current,1-30 DPD
+6,2025-11,Self-employed,Personal loan,132000.0,8,1-30 DPD,1-30 DPD
+6,2025-11,Self-employed,Personal loan,132000.0,9,1-30 DPD,
+7,2025-02,Salaried,Personal loan,113100.0,0,Current,Current
+7,2025-02,Salaried,Personal loan,113100.0,1,Current,Current
+7,2025-02,Salaried,Personal loan,113100.0,2,Current,Current
+7,2025-02,Salaried,Personal loan,113100.0,3,Current,Current
+7,2025-02,Salaried,Personal loan,113100.0,4,Current,Current
+7,2025-02,Salaried,Personal loan,113100.0,5,Current,1-30 DPD
+7,2025-02,Salaried,Personal loan,113100.0,6,1-30 DPD,1-30 DPD
+7,2025-02,Salaried,Personal loan,113100.0,7,1-30 DPD,Current
+7,2025-02,Salaried,Personal loan,113100.0,8,Current,Current
+7,2025-02,Salaried,Personal loan,113100.0,9,Current,
+8,2025-09,Salaried,Credit card,88400.0,0,Current,1-30 DPD
+8,2025-09,Salaried,Credit card,88400.0,1,1-30 DPD,31-60 DPD
+8,2025-09,Salaried,Credit card,88400.0,2,31-60 DPD,Current
+8,2025-09,Salaried,Credit card,88400.0,3,Current,Current
+8,2025-09,Salaried,Credit card,88400.0,4,Current,Current
+8,2025-09,Salaried,Credit card,88400.0,5,Current,Current
+8,2025-09,Salaried,Credit card,88400.0,6,Current,Current
+8,2025-09,Salaried,Credit card,88400.0,7,Current,Current
+8,2025-09,Salaried,Credit card,88400.0,8,Current,Current
+8,2025-09,Salaried,Credit card,88400.0,9,Current,
+9,2025-03,Self-employed,Credit card,92900.0,0,Current,Current
+9,2025-03,Self-employed,Credit card,92900.0,1,Current,Current
+9,2025-03,Self-employed,Credit card,92900.0,2,Current,Current
+9,2025-03,Self-employed,Credit card,92900.0,3,Current,Current
+9,2025-03,Self-employed,Credit card,92900.0,4,Current,Current
+9,2025-03,Self-employed,Credit card,92900.0,5,Current,Current
+9,2025-03,Self-employed,Credit card,92900.0,6,Current,Current
+9,2025-03,Self-employed,Credit card,92900.0,7,Current,Current
+9,2025-03,Self-employed,Credit card,92900.0,8,Current,Current
+9,2025-03,Self-employed,Credit card,92900.0,9,Current,
+10,2025-02,Salaried,Credit card,65700.0,0,Current,Current
+10,2025-02,Salaried,Credit card,65700.0,1,Current,Current
+10,2025-02,Salaried,Credit card,65700.0,2,Current,Current
+10,2025-02,Salaried,Credit card,65700.0,3,Current,Current
+10,2025-02,Salaried,Credit card,65700.0,4,Current,Current
+10,2025-02,Salaried,Credit card,65700.0,5,Current,Current
+10,2025-02,Salaried,Credit card,65700.0,6,Current,Current
+10,2025-02,Salaried,Credit card,65700.0,7,Current,Current
+10,2025-02,Salaried,Credit card,65700.0,8,Current,Current
+10,2025-02,Salaried,Credit card,65700.0,9,Current,
+11,2025-07,Salaried,Credit card,82600.0,0,Current,Current
+11,2025-07,Salaried,Credit card,82600.0,1,Current,Current
+11,2025-07,Salaried,Credit card,82600.0,2,Current,1-30 DPD
+11,2025-07,Salaried,Credit card,82600.0,3,1-30 DPD,Current
+11,2025-07,Salaried,Credit card,82600.0,4,Current,Current
+11,2025-07,Salaried,Credit card,82600.0,5,Current,Current
+11,2025-07,Salaried,Credit card,82600.0,6,Current,Current
+11,2025-07,Salaried,Credit card,82600.0,7,Current,Current
+11,2025-07,Salaried,Credit card,82600.0,8,Current,Current
+11,2025-07,Salaried,Credit card,82600.0,9,Current,
+12,2025-12,Self-employed,Personal loan,137300.0,0,Current,Current
+12,2025-12,Self-employed,Personal loan,137300.0,1,Current,Current
+12,2025-12,Self-employed,Personal loan,137300.0,2,Current,Current
+12,2025-12,Self-employed,Personal loan,137300.0,3,Current,Current
+12,2025-12,Self-employed,Personal loan,137300.0,4,Current,Current
+12,2025-12,Self-employed,Personal loan,137300.0,5,Current,Current
+12,2025-12,Self-employed,Personal loan,137300.0,6,Current,Current
+12,2025-12,Self-employed,Personal loan,137300.0,7,Current,Current
+12,2025-12,Self-employed,Personal loan,137300.0,8,Current,Current
+12,2025-12,Self-employed,Personal loan,137300.0,9,Current,
+13,2025-09,Self-employed,Personal loan,296900.0,0,Current,Current
+13,2025-09,Self-employed,Personal loan,296900.0,1,Current,1-30 DPD
+13,2025-09,Self-employed,Personal loan,296900.0,2,1-30 DPD,1-30 DPD
+13,2025-09,Self-employed,Personal loan,296900.0,3,1-30 DPD,31-60 DPD
+13,2025-09,Self-employed,Personal loan,296900.0,4,31-60 DPD,1-30 DPD
+13,2025-09,Self-employed,Personal loan,296900.0,5,1-30 DPD,1-30 DPD
+13,2025-09,Self-employed,Personal loan,296900.0,6,1-30 DPD,31-60 DPD
+13,2025-09,Self-employed,Personal loan,296900.0,7,31-60 DPD,61-90 DPD
+13,2025-09,Self-employed,Personal loan,296900.0,8,61-90 DPD,61-90 DPD
+13,2025-09,Self-employed,Personal loan,296900.0,9,61-90 DPD,
+14,2025-10,Salaried,Credit card,99000.0,0,Current,Current
+14,2025-10,Salaried,Credit card,99000.0,1,Current,Current
+14,2025-10,Salaried,Credit card,99000.0,2,Current,Current
+14,2025-10,Salaried,Credit card,99000.0,3,Current,Current
+14,2025-10,Salaried,Credit card,99000.0,4,Current,1-30 DPD
+14,2025-10,Salaried,Credit card,99000.0,5,1-30 DPD,Current
+14,2025-10,Salaried,Credit card,99000.0,6,Current,Current
+14,2025-10,Salaried,Credit card,99000.0,7,Current,Current
+14,2025-10,Salaried,Credit card,99000.0,8,Current,Current
+14,2025-10,Salaried,Credit card,99000.0,9,Current,
+15,2025-09,Self-employed,Credit card,64500.0,0,Current,Current
+15,2025-09,Self-employed,Credit card,64500.0,1,Current,Current
+15,2025-09,Self-employed,Credit card,64500.0,2,Current,Current
+15,2025-09,Self-employed,Credit card,64500.0,3,Current,1-30 DPD
+15,2025-09,Self-employed,Credit card,64500.0,4,1-30 DPD,31-60 DPD
+15,2025-09,Self-employed,Credit card,64500.0,5,31-60 DPD,31-60 DPD
+15,2025-09,Self-employed,Credit card,64500.0,6,31-60 DPD,Current
+15,2025-09,Self-employed,Credit card,64500.0,7,Current,Current
+15,2025-09,Self-employed,Credit card,64500.0,8,Current,Current
+15,2025-09,Self-employed,Credit card,64500.0,9,Current,
+16,2025-10,Self-employed,Personal loan,204800.0,0,Current,Current
+16,2025-10,Self-employed,Personal loan,204800.0,1,Current,Current
+16,2025-10,Self-employed,Personal loan,204800.0,2,Current,Current
+16,2025-10,Self-employed,Personal loan,204800.0,3,Current,Current
+16,2025-10,Self-employed,Personal loan,204800.0,4,Current,Current
+16,2025-10,Self-employed,Personal loan,204800.0,5,Current,Current
+16,2025-10,Self-employed,Personal loan,204800.0,6,Current,Current
+16,2025-10,Self-employed,Personal loan,204800.0,7,Current,Current
+16,2025-10,Self-employed,Personal loan,204800.0,8,Current,Current
+16,2025-10,Self-employed,Personal loan,204800.0,9,Current,
+17,2025-07,Self-employed,Consumer durable,29700.0,0,Current,Current
+17,2025-07,Self-employed,Consumer durable,29700.0,1,Current,Current
+17,2025-07,Self-employed,Consumer durable,29700.0,2,Current,Current
+17,2025-07,Self-employed,Consumer durable,29700.0,3,Current,Current
+17,2025-07,Self-employed,Consumer durable,29700.0,4,Current,Current
+17,2025-07,Self-employed,Consumer durable,29700.0,5,Current,Current
+17,2025-07,Self-employed,Consumer durable,29700.0,6,Current,Current
+17,2025-07,Self-employed,Consumer durable,29700.0,7,Current,Current
+17,2025-07,Self-employed,Consumer durable,29700.0,8,Current,Current
+17,2025-07,Self-employed,Consumer durable,29700.0,9,Current,
+18,2025-02,Salaried,Credit card,214900.0,0,Current,Current
+18,2025-02,Salaried,Credit card,214900.0,1,Current,Current
+18,2025-02,Salaried,Credit card,214900.0,2,Current,Current
+18,2025-02,Salaried,Credit card,214900.0,3,Current,Current
+18,2025-02,Salaried,Credit card,214900.0,4,Current,Current
+18,2025-02,Salaried,Credit card,214900.0,5,Current,Current
+18,2025-02,Salaried,Credit card,214900.0,6,Current,Current
+18,2025-02,Salaried,Credit card,214900.0,7,Current,Current
+18,2025-02,Salaried,Credit card,214900.0,8,Current,Current
+18,2025-02,Salaried,Credit card,214900.0,9,Current,
+19,2025-11,Self-employed,Consumer durable,43000.0,0,Current,Current
+19,2025-11,Self-employed,Consumer durable,43000.0,1,Current,Current
+19,2025-11,Self-employed,Consumer durable,43000.0,2,Current,Current
+19,2025-11,Self-employed,Consumer durable,43000.0,3,Current,Current
+19,2025-11,Self-employed,Consumer durable,43000.0,4,Current,Current
+19,2025-11,Self-employed,Consumer durable,43000.0,5,Current,Current
+19,2025-11,Self-employed,Consumer durable,43000.0,6,Current,Current
+19,2025-11,Self-employed,Consumer durable,43000.0,7,Current,Current
+19,2025-11,Self-employed,Consumer durable,43000.0,8,Current,Current
+19,2025-11,Self-employed,Consumer durable,43000.0,9,Current,
+20,2025-06,Self-employed,Credit card,167200.0,0,Current,Current
+20,2025-06,Self-employed,Credit card,167200.0,1,Current,Current
+20,2025-06,Self-employed,Credit card,167200.0,2,Current,Current
+20,2025-06,Self-employed,Credit card,167200.0,3,Current,Current
+20,2025-06,Self-employed,Credit card,167200.0,4,Current,Current
+20,2025-06,Self-employed,Credit card,167200.0,5,Current,Current
+20,2025-06,Self-employed,Credit card,167200.0,6,Current,Current
+20,2025-06,Self-employed,Credit card,167200.0,7,Current,Current
+20,2025-06,Self-employed,Credit card,167200.0,8,Current,1-30 DPD
+20,2025-06,Self-employed,Credit card,167200.0,9,1-30 DPD,
+21,2025-07,Salaried,Personal loan,80100.0,0,Current,Current
+21,2025-07,Salaried,Personal loan,80100.0,1,Current,Current
+21,2025-07,Salaried,Personal loan,80100.0,2,Current,Current
+21,2025-07,Salaried,Personal loan,80100.0,3,Current,Current
+21,2025-07,Salaried,Personal loan,80100.0,4,Current,Current
+21,2025-07,Salaried,Personal loan,80100.0,5,Current,Current
+21,2025-07,Salaried,Personal loan,80100.0,6,Current,Current
+21,2025-07,Salaried,Personal loan,80100.0,7,Current,1-30 DPD
+21,2025-07,Salaried,Personal loan,80100.0,8,1-30 DPD,1-30 DPD
+21,2025-07,Salaried,Personal loan,80100.0,9,1-30 DPD,
+22,2025-05,Self-employed,Consumer durable,134400.0,0,Current,Current
+22,2025-05,Self-employed,Consumer durable,134400.0,1,Current,Current
+22,2025-05,Self-employed,Consumer durable,134400.0,2,Current,Current
+22,2025-05,Self-employed,Consumer durable,134400.0,3,Current,Current
+22,2025-05,Self-employed,Consumer durable,134400.0,4,Current,Current
+22,2025-05,Self-employed,Consumer durable,134400.0,5,Current,Current
+22,2025-05,Self-employed,Consumer durable,134400.0,6,Current,Current
+22,2025-05,Self-employed,Consumer durable,134400.0,7,Current,Current
+22,2025-05,Self-employed,Consumer durable,134400.0,8,Current,Current
+22,2025-05,Self-employed,Consumer durable,134400.0,9,Current,
+23,2025-03,Self-employed,Consumer durable,422500.0,0,Current,Current
+23,2025-03,Self-employed,Consumer durable,422500.0,1,Current,Current
+23,2025-03,Self-employed,Consumer durable,422500.0,2,Current,Current
+23,2025-03,Self-employed,Consumer durable,422500.0,3,Current,Current
+23,2025-03,Self-employed,Consumer durable,422500.0,4,Current,Current
+23,2025-03,Self-employed,Consumer durable,422500.0,5,Current,Current
+23,2025-03,Self-employed,Consumer durable,422500.0,6,Current,Current
+23,2025-03,Self-employed,Consumer durable,422500.0,7,Current,Current
+23,2025-03,Self-employed,Consumer durable,422500.0,8,Current,Current
+23,2025-03,Self-employed,Consumer durable,422500.0,9,Current,
+24,2025-12,Salaried,Consumer durable,63300.0,0,Current,Current
+24,2025-12,Salaried,Consumer durable,63300.0,1,Current,Current
+24,2025-12,Salaried,Consumer durable,63300.0,2,Current,1-30 DPD
+24,2025-12,Salaried,Consumer durable,63300.0,3,1-30 DPD,1-30 DPD
+24,2025-12,Salaried,Consumer durable,63300.0,4,1-30 DPD,1-30 DPD
+24,2025-12,Salaried,Consumer durable,63300.0,5,1-30 DPD,Current
+24,2025-12,Salaried,Consumer durable,63300.0,6,Current,Current
+24,2025-12,Salaried,Consumer durable,63300.0,7,Current,Current
+24,2025-12,Salaried,Consumer durable,63300.0,8,Current,Current
+24,2025-12,Salaried,Consumer durable,63300.0,9,Current,
+25,2025-10,Self-employed,Consumer durable,56900.0,0,Current,Current
+25,2025-10,Self-employed,Consumer durable,56900.0,1,Current,Current
+25,2025-10,Self-employed,Consumer durable,56900.0,2,Current,Current
+25,2025-10,Self-employed,Consumer durable,56900.0,3,Current,1-30 DPD
+25,2025-10,Self-employed,Consumer durable,56900.0,4,1-30 DPD,1-30 DPD
+25,2025-10,Self-employed,Consumer durable,56900.0,5,1-30 DPD,Current
+25,2025-10,Self-employed,Consumer durable,56900.0,6,Current,Current
+25,2025-10,Self-employed,Consumer durable,56900.0,7,Current,Current
+25,2025-10,Self-employed,Consumer durable,56900.0,8,Current,Current
+25,2025-10,Self-employed,Consumer durable,56900.0,9,Current,
+26,2025-08,Salaried,Consumer durable,114800.0,0,Current,Current
+26,2025-08,Salaried,Consumer durable,114800.0,1,Current,Current
+26,2025-08,Salaried,Consumer durable,114800.0,2,Current,Current
+26,2025-08,Salaried,Consumer durable,114800.0,3,Current,Current
+26,2025-08,Salaried,Consumer durable,114800.0,4,Current,Current
+26,2025-08,Salaried,Consumer durable,114800.0,5,Current,Current
+26,2025-08,Salaried,Consumer durable,114800.0,6,Current,Current
+26,2025-08,Salaried,Consumer durable,114800.0,7,Current,Current
+26,2025-08,Salaried,Consumer durable,114800.0,8,Current,Current
+26,2025-08,Salaried,Consumer durable,114800.0,9,Current,
+27,2025-05,Self-employed,Credit card,294000.0,0,Current,Current
+27,2025-05,Self-employed,Credit card,294000.0,1,Current,Current
+27,2025-05,Self-employed,Credit card,294000.0,2,Current,Current
+27,2025-05,Self-employed,Credit card,294000.0,3,Current,Current
+27,2025-05,Self-employed,Credit card,294000.0,4,Current,Current
+27,2025-05,Self-employed,Credit card,294000.0,5,Current,Current
+27,2025-05,Self-employed,Credit card,294000.0,6,Current,Current
+27,2025-05,Self-employed,Credit card,294000.0,7,Current,Current
+27,2025-05,Self-employed,Credit card,294000.0,8,Current,Current
+27,2025-05,Self-employed,Credit card,294000.0,9,Current,
+28,2025-10,Self-employed,Personal loan,122600.0,0,Current,Current
+28,2025-10,Self-employed,Personal loan,122600.0,1,Current,Current
+28,2025-10,Self-employed,Personal loan,122600.0,2,Current,1-30 DPD
+28,2025-10,Self-employed,Personal loan,122600.0,3,1-30 DPD,1-30 DPD
+28,2025-10,Self-employed,Personal loan,122600.0,4,1-30 DPD,Current
+28,2025-10,Self-employed,Personal loan,122600.0,5,Current,Current
+28,2025-10,Self-employed,Personal loan,122600.0,6,Current,Current
+28,2025-10,Self-employed,Personal loan,122600.0,7,Current,Current
+28,2025-10,Self-employed,Personal loan,122600.0,8,Current,Current
+28,2025-10,Self-employed,Personal loan,122600.0,9,Current,
+29,2025-07,Salaried,Credit card,112300.0,0,Current,Current
+29,2025-07,Salaried,Credit card,112300.0,1,Current,1-30 DPD
+29,2025-07,Salaried,Credit card,112300.0,2,1-30 DPD,31-60 DPD
+29,2025-07,Salaried,Credit card,112300.0,3,31-60 DPD,Current
+29,2025-07,Salaried,Credit card,112300.0,4,Current,Current
+29,2025-07,Salaried,Credit card,112300.0,5,Current,Current
+29,2025-07,Salaried,Credit card,112300.0,6,Current,Current
+29,2025-07,Salaried,Credit card,112300.0,7,Current,Current
+29,2025-07,Salaried,Credit card,112300.0,8,Current,Current
+29,2025-07,Salaried,Credit card,112300.0,9,Current,
+30,2025-06,Salaried,Credit card,121800.0,0,Current,Current
+30,2025-06,Salaried,Credit card,121800.0,1,Current,Current
+30,2025-06,Salaried,Credit card,121800.0,2,Current,Current
+30,2025-06,Salaried,Credit card,121800.0,3,Current,Current
+30,2025-06,Salaried,Credit card,121800.0,4,Current,Current
+30,2025-06,Salaried,Credit card,121800.0,5,Current,Current
+30,2025-06,Salaried,Credit card,121800.0,6,Current,Current
+30,2025-06,Salaried,Credit card,121800.0,7,Current,Current
+30,2025-06,Salaried,Credit card,121800.0,8,Current,1-30 DPD
+30,2025-06,Salaried,Credit card,121800.0,9,1-30 DPD,
+31,2025-06,Salaried,Credit card,56800.0,0,Current,Current
+31,2025-06,Salaried,Credit card,56800.0,1,Current,Current
+31,2025-06,Salaried,Credit card,56800.0,2,Current,Current
+31,2025-06,Salaried,Credit card,56800.0,3,Current,Current
+31,2025-06,Salaried,Credit card,56800.0,4,Current,Current
+31,2025-06,Salaried,Credit card,56800.0,5,Current,Current
+31,2025-06,Salaried,Credit card,56800.0,6,Current,Current
+31,2025-06,Salaried,Credit card,56800.0,7,Current,Current
+31,2025-06,Salaried,Credit card,56800.0,8,Current,Current
+31,2025-06,Salaried,Credit card,56800.0,9,Current,
+32,2025-03,Self-employed,Credit card,122600.0,0,Current,Current
+32,2025-03,Self-employed,Credit card,122600.0,1,Current,Current
+32,2025-03,Self-employed,Credit card,122600.0,2,Current,Current
+32,2025-03,Self-employed,Credit card,122600.0,3,Current,Current
+32,2025-03,Self-employed,Credit card,122600.0,4,Current,Current
+32,2025-03,Self-employed,Credit card,122600.0,5,Current,Current
+32,2025-03,Self-employed,Credit card,122600.0,6,Current,Current
+32,2025-03,Self-employed,Credit card,122600.0,7,Current,Current
+32,2025-03,Self-employed,Credit card,122600.0,8,Current,Current
+32,2025-03,Self-employed,Credit card,122600.0,9,Current,
+33,2025-02,Salaried,Credit card,84500.0,0,Current,Current
+33,2025-02,Salaried,Credit card,84500.0,1,Current,Current
+33,2025-02,Salaried,Credit card,84500.0,2,Current,Current
+33,2025-02,Salaried,Credit card,84500.0,3,Current,Current
+33,2025-02,Salaried,Credit card,84500.0,4,Current,Current
+33,2025-02,Salaried,Credit card,84500.0,5,Current,Current
+33,2025-02,Salaried,Credit card,84500.0,6,Current,Current
+33,2025-02,Salaried,Credit card,84500.0,7,Current,Current
+33,2025-02,Salaried,Credit card,84500.0,8,Current,Current
+33,2025-02,Salaried,Credit card,84500.0,9,Current,
+34,2025-07,Self-employed,Consumer durable,257700.0,0,Current,Current
+34,2025-07,Self-employed,Consumer durable,257700.0,1,Current,Current
+34,2025-07,Self-employed,Consumer durable,257700.0,2,Current,Current
+34,2025-07,Self-employed,Consumer durable,257700.0,3,Current,Current
+34,2025-07,Self-employed,Consumer durable,257700.0,4,Current,Current
+34,2025-07,Self-employed,Consumer durable,257700.0,5,Current,Current
+34,2025-07,Self-employed,Consumer durable,257700.0,6,Current,Current
+34,2025-07,Self-employed,Consumer durable,257700.0,7,Current,Current
+34,2025-07,Self-employed,Consumer durable,257700.0,8,Current,Current
+34,2025-07,Self-employed,Consumer durable,257700.0,9,Current,
+35,2025-11,Salaried,Credit card,183300.0,0,Current,Current
+35,2025-11,Salaried,Credit card,183300.0,1,Current,Current
+35,2025-11,Salaried,Credit card,183300.0,2,Current,Current
+35,2025-11,Salaried,Credit card,183300.0,3,Current,Current
+35,2025-11,Salaried,Credit card,183300.0,4,Current,Current
+35,2025-11,Salaried,Credit card,183300.0,5,Current,Current
+35,2025-11,Salaried,Credit card,183300.0,6,Current,Current
+35,2025-11,Salaried,Credit card,183300.0,7,Current,Current
+35,2025-11,Salaried,Credit card,183300.0,8,Current,Current
+35,2025-11,Salaried,Credit card,183300.0,9,Current,
+36,2025-01,Salaried,Personal loan,46100.0,0,Current,Current
+36,2025-01,Salaried,Personal loan,46100.0,1,Current,Current
+36,2025-01,Salaried,Personal loan,46100.0,2,Current,Current
+36,2025-01,Salaried,Personal loan,46100.0,3,Current,Current
+36,2025-01,Salaried,Personal loan,46100.0,4,Current,Current
+36,2025-01,Salaried,Personal loan,46100.0,5,Current,Current
+36,2025-01,Salaried,Personal loan,46100.0,6,Current,Current
+36,2025-01,Salaried,Personal loan,46100.0,7,Current,Current
+36,2025-01,Salaried,Personal loan,46100.0,8,Current,Current
+36,2025-01,Salaried,Personal loan,46100.0,9,Current,
+37,2025-11,Self-employed,Credit card,90800.0,0,Current,Current
+37,2025-11,Self-employed,Credit card,90800.0,1,Current,Current
+37,2025-11,Self-employed,Credit card,90800.0,2,Current,Current
+37,2025-11,Self-employed,Credit card,90800.0,3,Current,Current
+37,2025-11,Self-employed,Credit card,90800.0,4,Current,Current
+37,2025-11,Self-employed,Credit card,90800.0,5,Current,Current
+37,2025-11,Self-employed,Credit card,90800.0,6,Current,Current
+37,2025-11,Self-employed,Credit card,90800.0,7,Current,Current
+37,2025-11,Self-employed,Credit card,90800.0,8,Current,Current
+37,2025-11,Self-employed,Credit card,90800.0,9,Current,
+38,2025-10,Salaried,Personal loan,153800.0,0,Current,Current
+38,2025-10,Salaried,Personal loan,153800.0,1,Current,Current
+38,2025-10,Salaried,Personal loan,153800.0,2,Current,Current
+38,2025-10,Salaried,Personal loan,153800.0,3,Current,Current
+38,2025-10,Salaried,Personal loan,153800.0,4,Current,Current
+38,2025-10,Salaried,Personal loan,153800.0,5,Current,Current
+38,2025-10,Salaried,Personal loan,153800.0,6,Current,Current
+38,2025-10,Salaried,Personal loan,153800.0,7,Current,1-30 DPD
+38,2025-10,Salaried,Personal loan,153800.0,8,1-30 DPD,Current
+38,2025-10,Salaried,Personal loan,153800.0,9,Current,
+39,2025-04,Salaried,Personal loan,57600.0,0,Current,Current
+39,2025-04,Salaried,Personal loan,57600.0,1,Current,Current
+39,2025-04,Salaried,Personal loan,57600.0,2,Current,Current
+39,2025-04,Salaried,Personal loan,57600.0,3,Current,Current
+39,2025-04,Salaried,Personal loan,57600.0,4,Current,Current
+39,2025-04,Salaried,Personal loan,57600.0,5,Current,Current
+39,2025-04,Salaried,Personal loan,57600.0,6,Current,Current
+39,2025-04,Salaried,Personal loan,57600.0,7,Current,Current
+39,2025-04,Salaried,Personal loan,57600.0,8,Current,Current
+39,2025-04,Salaried,Personal loan,57600.0,9,Current,
+40,2025-08,Salaried,Credit card,54100.0,0,Current,Current
+40,2025-08,Salaried,Credit card,54100.0,1,Current,Current
+40,2025-08,Salaried,Credit card,54100.0,2,Current,Current
+40,2025-08,Salaried,Credit card,54100.0,3,Current,Current
+40,2025-08,Salaried,Credit card,54100.0,4,Current,Current
+40,2025-08,Salaried,Credit card,54100.0,5,Current,Current
+40,2025-08,Salaried,Credit card,54100.0,6,Current,Current
+40,2025-08,Salaried,Credit card,54100.0,7,Current,Current
+40,2025-08,Salaried,Credit card,54100.0,8,Current,Current
+40,2025-08,Salaried,Credit card,54100.0,9,Current,
+41,2025-02,Salaried,Consumer durable,80800.0,0,Current,Current
+41,2025-02,Salaried,Consumer durable,80800.0,1,Current,Current
+41,2025-02,Salaried,Consumer durable,80800.0,2,Current,Current
+41,2025-02,Salaried,Consumer durable,80800.0,3,Current,Current
+41,2025-02,Salaried,Consumer durable,80800.0,4,Current,Current
+41,2025-02,Salaried,Consumer durable,80800.0,5,Current,Current
+41,2025-02,Salaried,Consumer durable,80800.0,6,Current,Current
+41,2025-02,Salaried,Consumer durable,80800.0,7,Current,Current
+41,2025-02,Salaried,Consumer durable,80800.0,8,Current,Current
+41,2025-02,Salaried,Consumer durable,80800.0,9,Current,
+42,2025-10,Salaried,Personal loan,136500.0,0,Current,Current
+42,2025-10,Salaried,Personal loan,136500.0,1,Current,Current
+42,2025-10,Salaried,Personal loan,136500.0,2,Current,Current
+42,2025-10,Salaried,Personal loan,136500.0,3,Current,Current
+42,2025-10,Salaried,Personal loan,136500.0,4,Current,Current
+42,2025-10,Salaried,Personal loan,136500.0,5,Current,1-30 DPD
+42,2025-10,Salaried,Personal loan,136500.0,6,1-30 DPD,31-60 DPD
+42,2025-10,Salaried,Personal loan,136500.0,7,31-60 DPD,31-60 DPD
+42,2025-10,Salaried,Personal loan,136500.0,8,31-60 DPD,Current
+42,2025-10,Salaried,Personal loan,136500.0,9,Current,
+43,2025-09,Salaried,Personal loan,214100.0,0,Current,Current
+43,2025-09,Salaried,Personal loan,214100.0,1,Current,Current
+43,2025-09,Salaried,Personal loan,214100.0,2,Current,Current
+43,2025-09,Salaried,Personal loan,214100.0,3,Current,Current
+43,2025-09,Salaried,Personal loan,214100.0,4,Current,1-30 DPD
+43,2025-09,Salaried,Personal loan,214100.0,5,1-30 DPD,31-60 DPD
+43,2025-09,Salaried,Personal loan,214100.0,6,31-60 DPD,Current
+43,2025-09,Salaried,Personal loan,214100.0,7,Current,Current
+43,2025-09,Salaried,Personal loan,214100.0,8,Current,Current
+43,2025-09,Salaried,Personal loan,214100.0,9,Current,
+44,2025-05,Salaried,Credit card,126900.0,0,Current,Current
+44,2025-05,Salaried,Credit card,126900.0,1,Current,Current
+44,2025-05,Salaried,Credit card,126900.0,2,Current,Current
+44,2025-05,Salaried,Credit card,126900.0,3,Current,Current
+44,2025-05,Salaried,Credit card,126900.0,4,Current,Current
+44,2025-05,Salaried,Credit card,126900.0,5,Current,Current
+44,2025-05,Salaried,Credit card,126900.0,6,Current,Current
+44,2025-05,Salaried,Credit card,126900.0,7,Current,Current
+44,2025-05,Salaried,Credit card,126900.0,8,Current,Current
+44,2025-05,Salaried,Credit card,126900.0,9,Current,
+45,2025-01,Salaried,Credit card,540600.0,0,Current,Current
+45,2025-01,Salaried,Credit card,540600.0,1,Current,Current
+45,2025-01,Salaried,Credit card,540600.0,2,Current,Current
+45,2025-01,Salaried,Credit card,540600.0,3,Current,Current
+45,2025-01,Salaried,Credit card,540600.0,4,Current,Current
+45,2025-01,Salaried,Credit card,540600.0,5,Current,1-30 DPD
+45,2025-01,Salaried,Credit card,540600.0,6,1-30 DPD,1-30 DPD
+45,2025-01,Salaried,Credit card,540600.0,7,1-30 DPD,Current
+45,2025-01,Salaried,Credit card,540600.0,8,Current,Current
+45,2025-01,Salaried,Credit card,540600.0,9,Current,
+46,2025-12,Salaried,Personal loan,70300.0,0,Current,Current
+46,2025-12,Salaried,Personal loan,70300.0,1,Current,Current
+46,2025-12,Salaried,Personal loan,70300.0,2,Current,Current
+46,2025-12,Salaried,Personal loan,70300.0,3,Current,Current
+46,2025-12,Salaried,Personal loan,70300.0,4,Current,Current
+46,2025-12,Salaried,Personal loan,70300.0,5,Current,Current
+46,2025-12,Salaried,Personal loan,70300.0,6,Current,Current
+46,2025-12,Salaried,Personal loan,70300.0,7,Current,Current
+46,2025-12,Salaried,Personal loan,70300.0,8,Current,Current
+46,2025-12,Salaried,Personal loan,70300.0,9,Current,
+47,2025-06,Salaried,Personal loan,176500.0,0,Current,Current
+47,2025-06,Salaried,Personal loan,176500.0,1,Current,Current
+47,2025-06,Salaried,Personal loan,176500.0,2,Current,Current
+47,2025-06,Salaried,Personal loan,176500.0,3,Current,Current
+47,2025-06,Salaried,Personal loan,176500.0,4,Current,Current
+47,2025-06,Salaried,Personal loan,176500.0,5,Current,Current
+47,2025-06,Salaried,Personal loan,176500.0,6,Current,Current
+47,2025-06,Salaried,Personal loan,176500.0,7,Current,Current
+47,2025-06,Salaried,Personal loan,176500.0,8,Current,Current
+47,2025-06,Salaried,Personal loan,176500.0,9,Current,
+48,2025-11,Salaried,Credit card,53100.0,0,Current,1-30 DPD
+48,2025-11,Salaried,Credit card,53100.0,1,1-30 DPD,Current
+48,2025-11,Salaried,Credit card,53100.0,2,Current,Current
+48,2025-11,Salaried,Credit card,53100.0,3,Current,1-30 DPD
+48,2025-11,Salaried,Credit card,53100.0,4,1-30 DPD,31-60 DPD
+48,2025-11,Salaried,Credit card,53100.0,5,31-60 DPD,31-60 DPD
+48,2025-11,Salaried,Credit card,53100.0,6,31-60 DPD,61-90 DPD
+48,2025-11,Salaried,Credit card,53100.0,7,61-90 DPD,31-60 DPD
+48,2025-11,Salaried,Credit card,53100.0,8,31-60 DPD,61-90 DPD
+48,2025-11,Salaried,Credit card,53100.0,9,61-90 DPD,
+49,2025-09,Self-employed,Consumer durable,310900.0,0,Current,Current
+49,2025-09,Self-employed,Consumer durable,310900.0,1,Current,Current
+49,2025-09,Self-employed,Consumer durable,310900.0,2,Current,Current
+49,2025-09,Self-employed,Consumer durable,310900.0,3,Current,Current
+49,2025-09,Self-employed,Consumer durable,310900.0,4,Current,Current
+49,2025-09,Self-employed,Consumer durable,310900.0,5,Current,Current
+49,2025-09,Self-employed,Consumer durable,310900.0,6,Current,Current
+49,2025-09,Self-employed,Consumer durable,310900.0,7,Current,Current
+49,2025-09,Self-employed,Consumer durable,310900.0,8,Current,Current
+49,2025-09,Self-employed,Consumer durable,310900.0,9,Current,
+50,2025-10,Salaried,Personal loan,264000.0,0,Current,Current
+50,2025-10,Salaried,Personal loan,264000.0,1,Current,Current
+50,2025-10,Salaried,Personal loan,264000.0,2,Current,Current
+50,2025-10,Salaried,Personal loan,264000.0,3,Current,Current
+50,2025-10,Salaried,Personal loan,264000.0,4,Current,Current
+50,2025-10,Salaried,Personal loan,264000.0,5,Current,Current
+50,2025-10,Salaried,Personal loan,264000.0,6,Current,Current
+50,2025-10,Salaried,Personal loan,264000.0,7,Current,Current
+50,2025-10,Salaried,Personal loan,264000.0,8,Current,Current
+50,2025-10,Salaried,Personal loan,264000.0,9,Current,
+51,2025-10,Salaried,Credit card,173200.0,0,Current,Current
+51,2025-10,Salaried,Credit card,173200.0,1,Current,Current
+51,2025-10,Salaried,Credit card,173200.0,2,Current,Current
+51,2025-10,Salaried,Credit card,173200.0,3,Current,Current
+51,2025-10,Salaried,Credit card,173200.0,4,Current,Current
+51,2025-10,Salaried,Credit card,173200.0,5,Current,Current
+51,2025-10,Salaried,Credit card,173200.0,6,Current,Current
+51,2025-10,Salaried,Credit card,173200.0,7,Current,Current
+51,2025-10,Salaried,Credit card,173200.0,8,Current,Current
+51,2025-10,Salaried,Credit card,173200.0,9,Current,
+52,2025-03,Salaried,Credit card,35300.0,0,Current,Current
+52,2025-03,Salaried,Credit card,35300.0,1,Current,Current
+52,2025-03,Salaried,Credit card,35300.0,2,Current,Current
+52,2025-03,Salaried,Credit card,35300.0,3,Current,Current
+52,2025-03,Salaried,Credit card,35300.0,4,Current,Current
+52,2025-03,Salaried,Credit card,35300.0,5,Current,Current
+52,2025-03,Salaried,Credit card,35300.0,6,Current,Current
+52,2025-03,Salaried,Credit card,35300.0,7,Current,Current
+52,2025-03,Salaried,Credit card,35300.0,8,Current,Current
+52,2025-03,Salaried,Credit card,35300.0,9,Current,
+53,2025-05,Self-employed,Personal loan,172200.0,0,Current,Current
+53,2025-05,Self-employed,Personal loan,172200.0,1,Current,Current
+53,2025-05,Self-employed,Personal loan,172200.0,2,Current,Current
+53,2025-05,Self-employed,Personal loan,172200.0,3,Current,Current
+53,2025-05,Self-employed,Personal loan,172200.0,4,Current,Current
+53,2025-05,Self-employed,Personal loan,172200.0,5,Current,Current
+53,2025-05,Self-employed,Personal loan,172200.0,6,Current,Current
+53,2025-05,Self-employed,Personal loan,172200.0,7,Current,Current
+53,2025-05,Self-employed,Personal loan,172200.0,8,Current,Current
+53,2025-05,Self-employed,Personal loan,172200.0,9,Current,
+54,2025-06,Self-employed,Consumer durable,64100.0,0,Current,Current
+54,2025-06,Self-employed,Consumer durable,64100.0,1,Current,Current
+54,2025-06,Self-employed,Consumer durable,64100.0,2,Current,1-30 DPD
+54,2025-06,Self-employed,Consumer durable,64100.0,3,1-30 DPD,31-60 DPD
+54,2025-06,Self-employed,Consumer durable,64100.0,4,31-60 DPD,31-60 DPD
+54,2025-06,Self-employed,Consumer durable,64100.0,5,31-60 DPD,1-30 DPD
+54,2025-06,Self-employed,Consumer durable,64100.0,6,1-30 DPD,Current
+54,2025-06,Self-employed,Consumer durable,64100.0,7,Current,Current
+54,2025-06,Self-employed,Consumer durable,64100.0,8,Current,Current
+54,2025-06,Self-employed,Consumer durable,64100.0,9,Current,
+55,2025-06,Self-employed,Personal loan,146500.0,0,Current,Current
+55,2025-06,Self-employed,Personal loan,146500.0,1,Current,Current
+55,2025-06,Self-employed,Personal loan,146500.0,2,Current,Current
+55,2025-06,Self-employed,Personal loan,146500.0,3,Current,Current
+55,2025-06,Self-employed,Personal loan,146500.0,4,Current,Current
+55,2025-06,Self-employed,Personal loan,146500.0,5,Current,Current
+55,2025-06,Self-employed,Personal loan,146500.0,6,Current,Current
+55,2025-06,Self-employed,Personal loan,146500.0,7,Current,1-30 DPD
+55,2025-06,Self-employed,Personal loan,146500.0,8,1-30 DPD,31-60 DPD
+55,2025-06,Self-employed,Personal loan,146500.0,9,31-60 DPD,
+56,2025-01,Self-employed,Personal loan,42400.0,0,Current,Current
+56,2025-01,Self-employed,Personal loan,42400.0,1,Current,Current
+56,2025-01,Self-employed,Personal loan,42400.0,2,Current,Current
+56,2025-01,Self-employed,Personal loan,42400.0,3,Current,Current
+56,2025-01,Self-employed,Personal loan,42400.0,4,Current,Current
+56,2025-01,Self-employed,Personal loan,42400.0,5,Current,Current
+56,2025-01,Self-employed,Personal loan,42400.0,6,Current,Current
+56,2025-01,Self-employed,Personal loan,42400.0,7,Current,Current
+56,2025-01,Self-employed,Personal loan,42400.0,8,Current,Current
+56,2025-01,Self-employed,Personal loan,42400.0,9,Current,
+57,2025-07,Self-employed,Personal loan,130000.0,0,Current,1-30 DPD
+57,2025-07,Self-employed,Personal loan,130000.0,1,1-30 DPD,31-60 DPD
+57,2025-07,Self-employed,Personal loan,130000.0,2,31-60 DPD,61-90 DPD
+57,2025-07,Self-employed,Personal loan,130000.0,3,61-90 DPD,61-90 DPD
+57,2025-07,Self-employed,Personal loan,130000.0,4,61-90 DPD,Current
+57,2025-07,Self-employed,Personal loan,130000.0,5,Current,1-30 DPD
+57,2025-07,Self-employed,Personal loan,130000.0,6,1-30 DPD,Current
+57,2025-07,Self-employed,Personal loan,130000.0,7,Current,Current
+57,2025-07,Self-employed,Personal loan,130000.0,8,Current,Current
+57,2025-07,Self-employed,Personal loan,130000.0,9,Current,
+58,2025-02,Self-employed,Personal loan,86700.0,0,Current,Current
+58,2025-02,Self-employed,Personal loan,86700.0,1,Current,Current
+58,2025-02,Self-employed,Personal loan,86700.0,2,Current,Current
+58,2025-02,Self-employed,Personal loan,86700.0,3,Current,Current
+58,2025-02,Self-employed,Personal loan,86700.0,4,Current,31-60 DPD
+58,2025-02,Self-employed,Personal loan,86700.0,5,31-60 DPD,1-30 DPD
+58,2025-02,Self-employed,Personal loan,86700.0,6,1-30 DPD,Current
+58,2025-02,Self-employed,Personal loan,86700.0,7,Current,Current
+58,2025-02,Self-employed,Personal loan,86700.0,8,Current,Current
+58,2025-02,Self-employed,Personal loan,86700.0,9,Current,
+59,2025-09,Salaried,Credit card,65800.0,0,Current,Current
+59,2025-09,Salaried,Credit card,65800.0,1,Current,Current
+59,2025-09,Salaried,Credit card,65800.0,2,Current,Current
+59,2025-09,Salaried,Credit card,65800.0,3,Current,Current
+59,2025-09,Salaried,Credit card,65800.0,4,Current,Current
+59,2025-09,Salaried,Credit card,65800.0,5,Current,Current
+59,2025-09,Salaried,Credit card,65800.0,6,Current,Current
+59,2025-09,Salaried,Credit card,65800.0,7,Current,Current
+59,2025-09,Salaried,Credit card,65800.0,8,Current,Current
+59,2025-09,Salaried,Credit card,65800.0,9,Current,
+60,2025-09,Self-employed,Credit card,160400.0,0,Current,Current
+60,2025-09,Self-employed,Credit card,160400.0,1,Current,Current
+60,2025-09,Self-employed,Credit card,160400.0,2,Current,Current
+60,2025-09,Self-employed,Credit card,160400.0,3,Current,Current
+60,2025-09,Self-employed,Credit card,160400.0,4,Current,1-30 DPD
+60,2025-09,Self-employed,Credit card,160400.0,5,1-30 DPD,Current
+60,2025-09,Self-employed,Credit card,160400.0,6,Current,Current
+60,2025-09,Self-employed,Credit card,160400.0,7,Current,Current
+60,2025-09,Self-employed,Credit card,160400.0,8,Current,Current
+60,2025-09,Self-employed,Credit card,160400.0,9,Current,
+61,2025-12,Self-employed,Credit card,105500.0,0,Current,Current
+61,2025-12,Self-employed,Credit card,105500.0,1,Current,Current
+61,2025-12,Self-employed,Credit card,105500.0,2,Current,Current
+61,2025-12,Self-employed,Credit card,105500.0,3,Current,1-30 DPD
+61,2025-12,Self-employed,Credit card,105500.0,4,1-30 DPD,31-60 DPD
+61,2025-12,Self-employed,Credit card,105500.0,5,31-60 DPD,61-90 DPD
+61,2025-12,Self-employed,Credit card,105500.0,6,61-90 DPD,90+ DPD
+61,2025-12,Self-employed,Credit card,105500.0,7,90+ DPD,90+ DPD
+61,2025-12,Self-employed,Credit card,105500.0,8,90+ DPD,90+ DPD
+61,2025-12,Self-employed,Credit card,105500.0,9,90+ DPD,
+62,2025-09,Self-employed,Credit card,95500.0,0,Current,Current
+62,2025-09,Self-employed,Credit card,95500.0,1,Current,Current
+62,2025-09,Self-employed,Credit card,95500.0,2,Current,Current
+62,2025-09,Self-employed,Credit card,95500.0,3,Current,Current
+62,2025-09,Self-employed,Credit card,95500.0,4,Current,1-30 DPD
+62,2025-09,Self-employed,Credit card,95500.0,5,1-30 DPD,Current
+62,2025-09,Self-employed,Credit card,95500.0,6,Current,1-30 DPD
+62,2025-09,Self-employed,Credit card,95500.0,7,1-30 DPD,31-60 DPD
+62,2025-09,Self-employed,Credit card,95500.0,8,31-60 DPD,31-60 DPD
+62,2025-09,Self-employed,Credit card,95500.0,9,31-60 DPD,
+63,2025-05,Salaried,Personal loan,176200.0,0,Current,Current
+63,2025-05,Salaried,Personal loan,176200.0,1,Current,Current
+63,2025-05,Salaried,Personal loan,176200.0,2,Current,Current
+63,2025-05,Salaried,Personal loan,176200.0,3,Current,Current
+63,2025-05,Salaried,Personal loan,176200.0,4,Current,Current
+63,2025-05,Salaried,Personal loan,176200.0,5,Current,Current
+63,2025-05,Salaried,Personal loan,176200.0,6,Current,Current
+63,2025-05,Salaried,Personal loan,176200.0,7,Current,Current
+63,2025-05,Salaried,Personal loan,176200.0,8,Current,Current
+63,2025-05,Salaried,Personal loan,176200.0,9,Current,
+64,2025-12,Self-employed,Consumer durable,376100.0,0,Current,1-30 DPD
+64,2025-12,Self-employed,Consumer durable,376100.0,1,1-30 DPD,Current
+64,2025-12,Self-employed,Consumer durable,376100.0,2,Current,1-30 DPD
+64,2025-12,Self-employed,Consumer durable,376100.0,3,1-30 DPD,1-30 DPD
+64,2025-12,Self-employed,Consumer durable,376100.0,4,1-30 DPD,1-30 DPD
+64,2025-12,Self-employed,Consumer durable,376100.0,5,1-30 DPD,Current
+64,2025-12,Self-employed,Consumer durable,376100.0,6,Current,Current
+64,2025-12,Self-employed,Consumer durable,376100.0,7,Current,Current
+64,2025-12,Self-employed,Consumer durable,376100.0,8,Current,Current
+64,2025-12,Self-employed,Consumer durable,376100.0,9,Current,
+65,2025-05,Salaried,Consumer durable,130500.0,0,Current,Current
+65,2025-05,Salaried,Consumer durable,130500.0,1,Current,Current
+65,2025-05,Salaried,Consumer durable,130500.0,2,Current,Current
+65,2025-05,Salaried,Consumer durable,130500.0,3,Current,Current
+65,2025-05,Salaried,Consumer durable,130500.0,4,Current,Current
+65,2025-05,Salaried,Consumer durable,130500.0,5,Current,Current
+65,2025-05,Salaried,Consumer durable,130500.0,6,Current,1-30 DPD
+65,2025-05,Salaried,Consumer durable,130500.0,7,1-30 DPD,Current
+65,2025-05,Salaried,Consumer durable,130500.0,8,Current,Current
+65,2025-05,Salaried,Consumer durable,130500.0,9,Current,
+66,2025-04,Salaried,Personal loan,33700.0,0,Current,Current
+66,2025-04,Salaried,Personal loan,33700.0,1,Current,Current
+66,2025-04,Salaried,Personal loan,33700.0,2,Current,Current
+66,2025-04,Salaried,Personal loan,33700.0,3,Current,Current
+66,2025-04,Salaried,Personal loan,33700.0,4,Current,Current
+66,2025-04,Salaried,Personal loan,33700.0,5,Current,Current
+66,2025-04,Salaried,Personal loan,33700.0,6,Current,Current
+66,2025-04,Salaried,Personal loan,33700.0,7,Current,Current
+66,2025-04,Salaried,Personal loan,33700.0,8,Current,Current
+66,2025-04,Salaried,Personal loan,33700.0,9,Current,
+67,2025-11,Salaried,Credit card,39600.0,0,Current,Current
+67,2025-11,Salaried,Credit card,39600.0,1,Current,Current
+67,2025-11,Salaried,Credit card,39600.0,2,Current,Current
+67,2025-11,Salaried,Credit card,39600.0,3,Current,Current
+67,2025-11,Salaried,Credit card,39600.0,4,Current,Current
+67,2025-11,Salaried,Credit card,39600.0,5,Current,Current
+67,2025-11,Salaried,Credit card,39600.0,6,Current,Current
+67,2025-11,Salaried,Credit card,39600.0,7,Current,Current
+67,2025-11,Salaried,Credit card,39600.0,8,Current,Current
+67,2025-11,Salaried,Credit card,39600.0,9,Current,
+68,2025-05,Salaried,Consumer durable,114100.0,0,Current,Current
+68,2025-05,Salaried,Consumer durable,114100.0,1,Current,Current
+68,2025-05,Salaried,Consumer durable,114100.0,2,Current,Current
+68,2025-05,Salaried,Consumer durable,114100.0,3,Current,Current
+68,2025-05,Salaried,Consumer durable,114100.0,4,Current,Current
+68,2025-05,Salaried,Consumer durable,114100.0,5,Current,Current
+68,2025-05,Salaried,Consumer durable,114100.0,6,Current,1-30 DPD
+68,2025-05,Salaried,Consumer durable,114100.0,7,1-30 DPD,Current
+68,2025-05,Salaried,Consumer durable,114100.0,8,Current,Current
+68,2025-05,Salaried,Consumer durable,114100.0,9,Current,
+69,2025-01,Self-employed,Credit card,212600.0,0,Current,Current
+69,2025-01,Self-employed,Credit card,212600.0,1,Current,Current
+69,2025-01,Self-employed,Credit card,212600.0,2,Current,Current
+69,2025-01,Self-employed,Credit card,212600.0,3,Current,Current
+69,2025-01,Self-employed,Credit card,212600.0,4,Current,Current
+69,2025-01,Self-employed,Credit card,212600.0,5,Current,Current
+69,2025-01,Self-employed,Credit card,212600.0,6,Current,Current
+69,2025-01,Self-employed,Credit card,212600.0,7,Current,Current
+69,2025-01,Self-employed,Credit card,212600.0,8,Current,Current
+69,2025-01,Self-employed,Credit card,212600.0,9,Current,
+70,2025-06,Salaried,Personal loan,119100.0,0,Current,Current
+70,2025-06,Salaried,Personal loan,119100.0,1,Current,Current
+70,2025-06,Salaried,Personal loan,119100.0,2,Current,Current
+70,2025-06,Salaried,Personal loan,119100.0,3,Current,Current
+70,2025-06,Salaried,Personal loan,119100.0,4,Current,Current
+70,2025-06,Salaried,Personal loan,119100.0,5,Current,Current
+70,2025-06,Salaried,Personal loan,119100.0,6,Current,Current
+70,2025-06,Salaried,Personal loan,119100.0,7,Current,Current
+70,2025-06,Salaried,Personal loan,119100.0,8,Current,Current
+70,2025-06,Salaried,Personal loan,119100.0,9,Current,
+71,2025-10,Salaried,Personal loan,152100.0,0,Current,Current
+71,2025-10,Salaried,Personal loan,152100.0,1,Current,Current
+71,2025-10,Salaried,Personal loan,152100.0,2,Current,Current
+71,2025-10,Salaried,Personal loan,152100.0,3,Current,Current
+71,2025-10,Salaried,Personal loan,152100.0,4,Current,Current
+71,2025-10,Salaried,Personal loan,152100.0,5,Current,Current
+71,2025-10,Salaried,Personal loan,152100.0,6,Current,1-30 DPD
+71,2025-10,Salaried,Personal loan,152100.0,7,1-30 DPD,Current
+71,2025-10,Salaried,Personal loan,152100.0,8,Current,Current
+71,2025-10,Salaried,Personal loan,152100.0,9,Current,
+72,2025-03,Salaried,Consumer durable,105000.0,0,Current,Current
+72,2025-03,Salaried,Consumer durable,105000.0,1,Current,Current
+72,2025-03,Salaried,Consumer durable,105000.0,2,Current,1-30 DPD
+72,2025-03,Salaried,Consumer durable,105000.0,3,1-30 DPD,61-90 DPD
+72,2025-03,Salaried,Consumer durable,105000.0,4,61-90 DPD,31-60 DPD
+72,2025-03,Salaried,Consumer durable,105000.0,5,31-60 DPD,Current
+72,2025-03,Salaried,Consumer durable,105000.0,6,Current,Current
+72,2025-03,Salaried,Consumer durable,105000.0,7,Current,Current
+72,2025-03,Salaried,Consumer durable,105000.0,8,Current,Current
+72,2025-03,Salaried,Consumer durable,105000.0,9,Current,
+73,2025-06,Self-employed,Credit card,203900.0,0,Current,Current
+73,2025-06,Self-employed,Credit card,203900.0,1,Current,Current
+73,2025-06,Self-employed,Credit card,203900.0,2,Current,Current
+73,2025-06,Self-employed,Credit card,203900.0,3,Current,Current
+73,2025-06,Self-employed,Credit card,203900.0,4,Current,31-60 DPD
+73,2025-06,Self-employed,Credit card,203900.0,5,31-60 DPD,61-90 DPD
+73,2025-06,Self-employed,Credit card,203900.0,6,61-90 DPD,61-90 DPD
+73,2025-06,Self-employed,Credit card,203900.0,7,61-90 DPD,31-60 DPD
+73,2025-06,Self-employed,Credit card,203900.0,8,31-60 DPD,31-60 DPD
+73,2025-06,Self-employed,Credit card,203900.0,9,31-60 DPD,
+74,2025-02,Self-employed,Credit card,162900.0,0,Current,Current
+74,2025-02,Self-employed,Credit card,162900.0,1,Current,Current
+74,2025-02,Self-employed,Credit card,162900.0,2,Current,1-30 DPD
+74,2025-02,Self-employed,Credit card,162900.0,3,1-30 DPD,1-30 DPD
+74,2025-02,Self-employed,Credit card,162900.0,4,1-30 DPD,1-30 DPD
+74,2025-02,Self-employed,Credit card,162900.0,5,1-30 DPD,Current
+74,2025-02,Self-employed,Credit card,162900.0,6,Current,Current
+74,2025-02,Self-employed,Credit card,162900.0,7,Current,Current
+74,2025-02,Self-employed,Credit card,162900.0,8,Current,Current
+74,2025-02,Self-employed,Credit card,162900.0,9,Current,
+75,2025-09,Self-employed,Consumer durable,56200.0,0,Current,Current
+75,2025-09,Self-employed,Consumer durable,56200.0,1,Current,Current
+75,2025-09,Self-employed,Consumer durable,56200.0,2,Current,Current
+75,2025-09,Self-employed,Consumer durable,56200.0,3,Current,Current
+75,2025-09,Self-employed,Consumer durable,56200.0,4,Current,Current
+75,2025-09,Self-employed,Consumer durable,56200.0,5,Current,Current
+75,2025-09,Self-employed,Consumer durable,56200.0,6,Current,Current
+75,2025-09,Self-employed,Consumer durable,56200.0,7,Current,Current
+75,2025-09,Self-employed,Consumer durable,56200.0,8,Current,Current
+75,2025-09,Self-employed,Consumer durable,56200.0,9,Current,
+76,2025-06,Salaried,Personal loan,146000.0,0,Current,Current
+76,2025-06,Salaried,Personal loan,146000.0,1,Current,1-30 DPD
+76,2025-06,Salaried,Personal loan,146000.0,2,1-30 DPD,Current
+76,2025-06,Salaried,Personal loan,146000.0,3,Current,Current
+76,2025-06,Salaried,Personal loan,146000.0,4,Current,Current
+76,2025-06,Salaried,Personal loan,146000.0,5,Current,Current
+76,2025-06,Salaried,Personal loan,146000.0,6,Current,1-30 DPD
+76,2025-06,Salaried,Personal loan,146000.0,7,1-30 DPD,Current
+76,2025-06,Salaried,Personal loan,146000.0,8,Current,1-30 DPD
+76,2025-06,Salaried,Personal loan,146000.0,9,1-30 DPD,
+77,2025-04,Self-employed,Consumer durable,40000.0,0,Current,Current
+77,2025-04,Self-employed,Consumer durable,40000.0,1,Current,Current
+77,2025-04,Self-employed,Consumer durable,40000.0,2,Current,Current
+77,2025-04,Self-employed,Consumer durable,40000.0,3,Current,Current
+77,2025-04,Self-employed,Consumer durable,40000.0,4,Current,Current
+77,2025-04,Self-employed,Consumer durable,40000.0,5,Current,Current
+77,2025-04,Self-employed,Consumer durable,40000.0,6,Current,Current
+77,2025-04,Self-employed,Consumer durable,40000.0,7,Current,Current
+77,2025-04,Self-employed,Consumer durable,40000.0,8,Current,Current
+77,2025-04,Self-employed,Consumer durable,40000.0,9,Current,
+78,2025-03,Self-employed,Credit card,146000.0,0,Current,Current
+78,2025-03,Self-employed,Credit card,146000.0,1,Current,Current
+78,2025-03,Self-employed,Credit card,146000.0,2,Current,Current
+78,2025-03,Self-employed,Credit card,146000.0,3,Current,Current
+78,2025-03,Self-employed,Credit card,146000.0,4,Current,Current
+78,2025-03,Self-employed,Credit card,146000.0,5,Current,31-60 DPD
+78,2025-03,Self-employed,Credit card,146000.0,6,31-60 DPD,31-60 DPD
+78,2025-03,Self-employed,Credit card,146000.0,7,31-60 DPD,61-90 DPD
+78,2025-03,Self-employed,Credit card,146000.0,8,61-90 DPD,1-30 DPD
+78,2025-03,Self-employed,Credit card,146000.0,9,1-30 DPD,
+79,2025-07,Salaried,Credit card,90800.0,0,Current,1-30 DPD
+79,2025-07,Salaried,Credit card,90800.0,1,1-30 DPD,Current
+79,2025-07,Salaried,Credit card,90800.0,2,Current,Current
+79,2025-07,Salaried,Credit card,90800.0,3,Current,Current
+79,2025-07,Salaried,Credit card,90800.0,4,Current,Current
+79,2025-07,Salaried,Credit card,90800.0,5,Current,Current
+79,2025-07,Salaried,Credit card,90800.0,6,Current,Current
+79,2025-07,Salaried,Credit card,90800.0,7,Current,Current
+79,2025-07,Salaried,Credit card,90800.0,8,Current,1-30 DPD
+79,2025-07,Salaried,Credit card,90800.0,9,1-30 DPD,
+80,2025-09,Salaried,Personal loan,121100.0,0,Current,Current
+80,2025-09,Salaried,Personal loan,121100.0,1,Current,Current
+80,2025-09,Salaried,Personal loan,121100.0,2,Current,Current
+80,2025-09,Salaried,Personal loan,121100.0,3,Current,Current
+80,2025-09,Salaried,Personal loan,121100.0,4,Current,Current
+80,2025-09,Salaried,Personal loan,121100.0,5,Current,Current
+80,2025-09,Salaried,Personal loan,121100.0,6,Current,Current
+80,2025-09,Salaried,Personal loan,121100.0,7,Current,Current
+80,2025-09,Salaried,Personal loan,121100.0,8,Current,Current
+80,2025-09,Salaried,Personal loan,121100.0,9,Current,
+81,2025-12,Salaried,Personal loan,134700.0,0,Current,Current
+81,2025-12,Salaried,Personal loan,134700.0,1,Current,Current
+81,2025-12,Salaried,Personal loan,134700.0,2,Current,Current
+81,2025-12,Salaried,Personal loan,134700.0,3,Current,Current
+81,2025-12,Salaried,Personal loan,134700.0,4,Current,Current
+81,2025-12,Salaried,Personal loan,134700.0,5,Current,Current
+81,2025-12,Salaried,Personal loan,134700.0,6,Current,1-30 DPD
+81,2025-12,Salaried,Personal loan,134700.0,7,1-30 DPD,1-30 DPD
+81,2025-12,Salaried,Personal loan,134700.0,8,1-30 DPD,31-60 DPD
+81,2025-12,Salaried,Personal loan,134700.0,9,31-60 DPD,
+82,2025-06,Salaried,Personal loan,131000.0,0,Current,Current
+82,2025-06,Salaried,Personal loan,131000.0,1,Current,Current
+82,2025-06,Salaried,Personal loan,131000.0,2,Current,Current
+82,2025-06,Salaried,Personal loan,131000.0,3,Current,Current
+82,2025-06,Salaried,Personal loan,131000.0,4,Current,Current
+82,2025-06,Salaried,Personal loan,131000.0,5,Current,Current
+82,2025-06,Salaried,Personal loan,131000.0,6,Current,Current
+82,2025-06,Salaried,Personal loan,131000.0,7,Current,Current
+82,2025-06,Salaried,Personal loan,131000.0,8,Current,Current
+82,2025-06,Salaried,Personal loan,131000.0,9,Current,
+83,2025-02,Salaried,Personal loan,274100.0,0,Current,Current
+83,2025-02,Salaried,Personal loan,274100.0,1,Current,Current
+83,2025-02,Salaried,Personal loan,274100.0,2,Current,Current
+83,2025-02,Salaried,Personal loan,274100.0,3,Current,Current
+83,2025-02,Salaried,Personal loan,274100.0,4,Current,Current
+83,2025-02,Salaried,Personal loan,274100.0,5,Current,Current
+83,2025-02,Salaried,Personal loan,274100.0,6,Current,Current
+83,2025-02,Salaried,Personal loan,274100.0,7,Current,1-30 DPD
+83,2025-02,Salaried,Personal loan,274100.0,8,1-30 DPD,Current
+83,2025-02,Salaried,Personal loan,274100.0,9,Current,
+84,2025-10,Salaried,Personal loan,111500.0,0,Current,Current
+84,2025-10,Salaried,Personal loan,111500.0,1,Current,Current
+84,2025-10,Salaried,Personal loan,111500.0,2,Current,Current
+84,2025-10,Salaried,Personal loan,111500.0,3,Current,Current
+84,2025-10,Salaried,Personal loan,111500.0,4,Current,Current
+84,2025-10,Salaried,Personal loan,111500.0,5,Current,Current
+84,2025-10,Salaried,Personal loan,111500.0,6,Current,1-30 DPD
+84,2025-10,Salaried,Personal loan,111500.0,7,1-30 DPD,Current
+84,2025-10,Salaried,Personal loan,111500.0,8,Current,Current
+84,2025-10,Salaried,Personal loan,111500.0,9,Current,
+85,2025-08,Salaried,Personal loan,123400.0,0,Current,Current
+85,2025-08,Salaried,Personal loan,123400.0,1,Current,Current
+85,2025-08,Salaried,Personal loan,123400.0,2,Current,Current
+85,2025-08,Salaried,Personal loan,123400.0,3,Current,1-30 DPD
+85,2025-08,Salaried,Personal loan,123400.0,4,1-30 DPD,31-60 DPD
+85,2025-08,Salaried,Personal loan,123400.0,5,31-60 DPD,1-30 DPD
+85,2025-08,Salaried,Personal loan,123400.0,6,1-30 DPD,1-30 DPD
+85,2025-08,Salaried,Personal loan,123400.0,7,1-30 DPD,Current
+85,2025-08,Salaried,Personal loan,123400.0,8,Current,Current
+85,2025-08,Salaried,Personal loan,123400.0,9,Current,
+86,2025-09,Salaried,Credit card,258900.0,0,Current,Current
+86,2025-09,Salaried,Credit card,258900.0,1,Current,Current
+86,2025-09,Salaried,Credit card,258900.0,2,Current,Current
+86,2025-09,Salaried,Credit card,258900.0,3,Current,Current
+86,2025-09,Salaried,Credit card,258900.0,4,Current,Current
+86,2025-09,Salaried,Credit card,258900.0,5,Current,Current
+86,2025-09,Salaried,Credit card,258900.0,6,Current,Current
+86,2025-09,Salaried,Credit card,258900.0,7,Current,Current
+86,2025-09,Salaried,Credit card,258900.0,8,Current,Current
+86,2025-09,Salaried,Credit card,258900.0,9,Current,
+87,2025-02,Salaried,Consumer durable,374300.0,0,Current,Current
+87,2025-02,Salaried,Consumer durable,374300.0,1,Current,Current
+87,2025-02,Salaried,Consumer durable,374300.0,2,Current,Current
+87,2025-02,Salaried,Consumer durable,374300.0,3,Current,Current
+87,2025-02,Salaried,Consumer durable,374300.0,4,Current,Current
+87,2025-02,Salaried,Consumer durable,374300.0,5,Current,1-30 DPD
+87,2025-02,Salaried,Consumer durable,374300.0,6,1-30 DPD,Current
+87,2025-02,Salaried,Consumer durable,374300.0,7,Current,Current
+87,2025-02,Salaried,Consumer durable,374300.0,8,Current,Current
+87,2025-02,Salaried,Consumer durable,374300.0,9,Current,
+88,2025-04,Self-employed,Personal loan,107800.0,0,Current,Current
+88,2025-04,Self-employed,Personal loan,107800.0,1,Current,Current
+88,2025-04,Self-employed,Personal loan,107800.0,2,Current,Current
+88,2025-04,Self-employed,Personal loan,107800.0,3,Current,Current
+88,2025-04,Self-employed,Personal loan,107800.0,4,Current,Current
+88,2025-04,Self-employed,Personal loan,107800.0,5,Current,Current
+88,2025-04,Self-employed,Personal loan,107800.0,6,Current,Current
+88,2025-04,Self-employed,Personal loan,107800.0,7,Current,Current
+88,2025-04,Self-employed,Personal loan,107800.0,8,Current,Current
+88,2025-04,Self-employed,Personal loan,107800.0,9,Current,
+89,2025-10,Salaried,Personal loan,78200.0,0,Current,Current
+89,2025-10,Salaried,Personal loan,78200.0,1,Current,Current
+89,2025-10,Salaried,Personal loan,78200.0,2,Current,Current
+89,2025-10,Salaried,Personal loan,78200.0,3,Current,Current
+89,2025-10,Salaried,Personal loan,78200.0,4,Current,Current
+89,2025-10,Salaried,Personal loan,78200.0,5,Current,Current
+89,2025-10,Salaried,Personal loan,78200.0,6,Current,Current
+89,2025-10,Salaried,Personal loan,78200.0,7,Current,Current
+89,2025-10,Salaried,Personal loan,78200.0,8,Current,Current
+89,2025-10,Salaried,Personal loan,78200.0,9,Current,
+90,2025-10,Salaried,Credit card,80800.0,0,Current,Current
+90,2025-10,Salaried,Credit card,80800.0,1,Current,Current
+90,2025-10,Salaried,Credit card,80800.0,2,Current,Current
+90,2025-10,Salaried,Credit card,80800.0,3,Current,Current
+90,2025-10,Salaried,Credit card,80800.0,4,Current,Current
+90,2025-10,Salaried,Credit card,80800.0,5,Current,Current
+90,2025-10,Salaried,Credit card,80800.0,6,Current,Current
+90,2025-10,Salaried,Credit card,80800.0,7,Current,1-30 DPD
+90,2025-10,Salaried,Credit card,80800.0,8,1-30 DPD,1-30 DPD
+90,2025-10,Salaried,Credit card,80800.0,9,1-30 DPD,
+91,2025-06,Self-employed,Credit card,146200.0,0,Current,1-30 DPD
+91,2025-06,Self-employed,Credit card,146200.0,1,1-30 DPD,31-60 DPD
+91,2025-06,Self-employed,Credit card,146200.0,2,31-60 DPD,Current
+91,2025-06,Self-employed,Credit card,146200.0,3,Current,Current
+91,2025-06,Self-employed,Credit card,146200.0,4,Current,Current
+91,2025-06,Self-employed,Credit card,146200.0,5,Current,Current
+91,2025-06,Self-employed,Credit card,146200.0,6,Current,Current
+91,2025-06,Self-employed,Credit card,146200.0,7,Current,Current
+91,2025-06,Self-employed,Credit card,146200.0,8,Current,Current
+91,2025-06,Self-employed,Credit card,146200.0,9,Current,
+92,2025-10,Salaried,Credit card,95600.0,0,Current,Current
+92,2025-10,Salaried,Credit card,95600.0,1,Current,Current
+92,2025-10,Salaried,Credit card,95600.0,2,Current,Current
+92,2025-10,Salaried,Credit card,95600.0,3,Current,Current
+92,2025-10,Salaried,Credit card,95600.0,4,Current,Current
+92,2025-10,Salaried,Credit card,95600.0,5,Current,Current
+92,2025-10,Salaried,Credit card,95600.0,6,Current,Current
+92,2025-10,Salaried,Credit card,95600.0,7,Current,Current
+92,2025-10,Salaried,Credit card,95600.0,8,Current,Current
+92,2025-10,Salaried,Credit card,95600.0,9,Current,
+93,2025-11,Salaried,Consumer durable,35000.0,0,Current,Current
+93,2025-11,Salaried,Consumer durable,35000.0,1,Current,Current
+93,2025-11,Salaried,Consumer durable,35000.0,2,Current,Current
+93,2025-11,Salaried,Consumer durable,35000.0,3,Current,Current
+93,2025-11,Salaried,Consumer durable,35000.0,4,Current,Current
+93,2025-11,Salaried,Consumer durable,35000.0,5,Current,Current
+93,2025-11,Salaried,Consumer durable,35000.0,6,Current,Current
+93,2025-11,Salaried,Consumer durable,35000.0,7,Current,Current
+93,2025-11,Salaried,Consumer durable,35000.0,8,Current,Current
+93,2025-11,Salaried,Consumer durable,35000.0,9,Current,
+94,2025-05,Salaried,Personal loan,226400.0,0,Current,Current
+94,2025-05,Salaried,Personal loan,226400.0,1,Current,Current
+94,2025-05,Salaried,Personal loan,226400.0,2,Current,Current
+94,2025-05,Salaried,Personal loan,226400.0,3,Current,Current
+94,2025-05,Salaried,Personal loan,226400.0,4,Current,Current
+94,2025-05,Salaried,Personal loan,226400.0,5,Current,Current
+94,2025-05,Salaried,Personal loan,226400.0,6,Current,Current
+94,2025-05,Salaried,Personal loan,226400.0,7,Current,31-60 DPD
+94,2025-05,Salaried,Personal loan,226400.0,8,31-60 DPD,31-60 DPD
+94,2025-05,Salaried,Personal loan,226400.0,9,31-60 DPD,
+95,2025-11,Salaried,Credit card,185400.0,0,Current,1-30 DPD
+95,2025-11,Salaried,Credit card,185400.0,1,1-30 DPD,Current
+95,2025-11,Salaried,Credit card,185400.0,2,Current,Current
+95,2025-11,Salaried,Credit card,185400.0,3,Current,Current
+95,2025-11,Salaried,Credit card,185400.0,4,Current,Current
+95,2025-11,Salaried,Credit card,185400.0,5,Current,1-30 DPD
+95,2025-11,Salaried,Credit card,185400.0,6,1-30 DPD,1-30 DPD
+95,2025-11,Salaried,Credit card,185400.0,7,1-30 DPD,Current
+95,2025-11,Salaried,Credit card,185400.0,8,Current,Current
+95,2025-11,Salaried,Credit card,185400.0,9,Current,
+96,2025-04,Salaried,Consumer durable,229900.0,0,Current,Current
+96,2025-04,Salaried,Consumer durable,229900.0,1,Current,Current
+96,2025-04,Salaried,Consumer durable,229900.0,2,Current,Current
+96,2025-04,Salaried,Consumer durable,229900.0,3,Current,Current
+96,2025-04,Salaried,Consumer durable,229900.0,4,Current,Current
+96,2025-04,Salaried,Consumer durable,229900.0,5,Current,Current
+96,2025-04,Salaried,Consumer durable,229900.0,6,Current,Current
+96,2025-04,Salaried,Consumer durable,229900.0,7,Current,Current
+96,2025-04,Salaried,Consumer durable,229900.0,8,Current,Current
+96,2025-04,Salaried,Consumer durable,229900.0,9,Current,
+97,2025-03,Salaried,Credit card,261400.0,0,Current,Current
+97,2025-03,Salaried,Credit card,261400.0,1,Current,Current
+97,2025-03,Salaried,Credit card,261400.0,2,Current,Current
+97,2025-03,Salaried,Credit card,261400.0,3,Current,Current
+97,2025-03,Salaried,Credit card,261400.0,4,Current,Current
+97,2025-03,Salaried,Credit card,261400.0,5,Current,Current
+97,2025-03,Salaried,Credit card,261400.0,6,Current,Current
+97,2025-03,Salaried,Credit card,261400.0,7,Current,Current
+97,2025-03,Salaried,Credit card,261400.0,8,Current,Current
+97,2025-03,Salaried,Credit card,261400.0,9,Current,
+98,2025-09,Salaried,Credit card,123500.0,0,Current,Current
+98,2025-09,Salaried,Credit card,123500.0,1,Current,Current
+98,2025-09,Salaried,Credit card,123500.0,2,Current,Current
+98,2025-09,Salaried,Credit card,123500.0,3,Current,Current
+98,2025-09,Salaried,Credit card,123500.0,4,Current,Current
+98,2025-09,Salaried,Credit card,123500.0,5,Current,Current
+98,2025-09,Salaried,Credit card,123500.0,6,Current,Current
+98,2025-09,Salaried,Credit card,123500.0,7,Current,Current
+98,2025-09,Salaried,Credit card,123500.0,8,Current,Current
+98,2025-09,Salaried,Credit card,123500.0,9,Current,
+99,2025-08,Salaried,Consumer durable,129200.0,0,Current,Current
+99,2025-08,Salaried,Consumer durable,129200.0,1,Current,Current
+99,2025-08,Salaried,Consumer durable,129200.0,2,Current,Current
+99,2025-08,Salaried,Consumer durable,129200.0,3,Current,Current
+99,2025-08,Salaried,Consumer durable,129200.0,4,Current,Current
+99,2025-08,Salaried,Consumer durable,129200.0,5,Current,Current
+99,2025-08,Salaried,Consumer durable,129200.0,6,Current,Current
+99,2025-08,Salaried,Consumer durable,129200.0,7,Current,Current
+99,2025-08,Salaried,Consumer durable,129200.0,8,Current,Current
+99,2025-08,Salaried,Consumer durable,129200.0,9,Current,
+100,2025-02,Self-employed,Personal loan,209900.0,0,Current,1-30 DPD
+100,2025-02,Self-employed,Personal loan,209900.0,1,1-30 DPD,1-30 DPD
+100,2025-02,Self-employed,Personal loan,209900.0,2,1-30 DPD,Current
+100,2025-02,Self-employed,Personal loan,209900.0,3,Current,Current
+100,2025-02,Self-employed,Personal loan,209900.0,4,Current,Current
+100,2025-02,Self-employed,Personal loan,209900.0,5,Current,Current
+100,2025-02,Self-employed,Personal loan,209900.0,6,Current,Current
+100,2025-02,Self-employed,Personal loan,209900.0,7,Current,Current
+100,2025-02,Self-employed,Personal loan,209900.0,8,Current,Current
+100,2025-02,Self-employed,Personal loan,209900.0,9,Current,
+101,2025-10,Salaried,Personal loan,49500.0,0,Current,1-30 DPD
+101,2025-10,Salaried,Personal loan,49500.0,1,1-30 DPD,1-30 DPD
+101,2025-10,Salaried,Personal loan,49500.0,2,1-30 DPD,Current
+101,2025-10,Salaried,Personal loan,49500.0,3,Current,Current
+101,2025-10,Salaried,Personal loan,49500.0,4,Current,1-30 DPD
+101,2025-10,Salaried,Personal loan,49500.0,5,1-30 DPD,1-30 DPD
+101,2025-10,Salaried,Personal loan,49500.0,6,1-30 DPD,Current
+101,2025-10,Salaried,Personal loan,49500.0,7,Current,Current
+101,2025-10,Salaried,Personal loan,49500.0,8,Current,Current
+101,2025-10,Salaried,Personal loan,49500.0,9,Current,
+102,2025-03,Salaried,Personal loan,86800.0,0,Current,Current
+102,2025-03,Salaried,Personal loan,86800.0,1,Current,Current
+102,2025-03,Salaried,Personal loan,86800.0,2,Current,Current
+102,2025-03,Salaried,Personal loan,86800.0,3,Current,Current
+102,2025-03,Salaried,Personal loan,86800.0,4,Current,Current
+102,2025-03,Salaried,Personal loan,86800.0,5,Current,Current
+102,2025-03,Salaried,Personal loan,86800.0,6,Current,Current
+102,2025-03,Salaried,Personal loan,86800.0,7,Current,1-30 DPD
+102,2025-03,Salaried,Personal loan,86800.0,8,1-30 DPD,Current
+102,2025-03,Salaried,Personal loan,86800.0,9,Current,
+103,2025-10,Salaried,Consumer durable,105000.0,0,Current,Current
+103,2025-10,Salaried,Consumer durable,105000.0,1,Current,Current
+103,2025-10,Salaried,Consumer durable,105000.0,2,Current,Current
+103,2025-10,Salaried,Consumer durable,105000.0,3,Current,Current
+103,2025-10,Salaried,Consumer durable,105000.0,4,Current,Current
+103,2025-10,Salaried,Consumer durable,105000.0,5,Current,Current
+103,2025-10,Salaried,Consumer durable,105000.0,6,Current,Current
+103,2025-10,Salaried,Consumer durable,105000.0,7,Current,Current
+103,2025-10,Salaried,Consumer durable,105000.0,8,Current,Current
+103,2025-10,Salaried,Consumer durable,105000.0,9,Current,
+104,2025-01,Self-employed,Consumer durable,198600.0,0,Current,Current
+104,2025-01,Self-employed,Consumer durable,198600.0,1,Current,31-60 DPD
+104,2025-01,Self-employed,Consumer durable,198600.0,2,31-60 DPD,31-60 DPD
+104,2025-01,Self-employed,Consumer durable,198600.0,3,31-60 DPD,Current
+104,2025-01,Self-employed,Consumer durable,198600.0,4,Current,Current
+104,2025-01,Self-employed,Consumer durable,198600.0,5,Current,Current
+104,2025-01,Self-employed,Consumer durable,198600.0,6,Current,Current
+104,2025-01,Self-employed,Consumer durable,198600.0,7,Current,Current
+104,2025-01,Self-employed,Consumer durable,198600.0,8,Current,Current
+104,2025-01,Self-employed,Consumer durable,198600.0,9,Current,
+105,2025-10,Self-employed,Personal loan,76900.0,0,Current,Current
+105,2025-10,Self-employed,Personal loan,76900.0,1,Current,Current
+105,2025-10,Self-employed,Personal loan,76900.0,2,Current,Current
+105,2025-10,Self-employed,Personal loan,76900.0,3,Current,Current
+105,2025-10,Self-employed,Personal loan,76900.0,4,Current,Current
+105,2025-10,Self-employed,Personal loan,76900.0,5,Current,Current
+105,2025-10,Self-employed,Personal loan,76900.0,6,Current,1-30 DPD
+105,2025-10,Self-employed,Personal loan,76900.0,7,1-30 DPD,31-60 DPD
+105,2025-10,Self-employed,Personal loan,76900.0,8,31-60 DPD,61-90 DPD
+105,2025-10,Self-employed,Personal loan,76900.0,9,61-90 DPD,
+106,2025-10,Self-employed,Credit card,68700.0,0,Current,Current
+106,2025-10,Self-employed,Credit card,68700.0,1,Current,Current
+106,2025-10,Self-employed,Credit card,68700.0,2,Current,Current
+106,2025-10,Self-employed,Credit card,68700.0,3,Current,Current
+106,2025-10,Self-employed,Credit card,68700.0,4,Current,Current
+106,2025-10,Self-employed,Credit card,68700.0,5,Current,Current
+106,2025-10,Self-employed,Credit card,68700.0,6,Current,Current
+106,2025-10,Self-employed,Credit card,68700.0,7,Current,Current
+106,2025-10,Self-employed,Credit card,68700.0,8,Current,Current
+106,2025-10,Self-employed,Credit card,68700.0,9,Current,
+107,2025-10,Salaried,Credit card,82400.0,0,Current,Current
+107,2025-10,Salaried,Credit card,82400.0,1,Current,Current
+107,2025-10,Salaried,Credit card,82400.0,2,Current,Current
+107,2025-10,Salaried,Credit card,82400.0,3,Current,Current
+107,2025-10,Salaried,Credit card,82400.0,4,Current,Current
+107,2025-10,Salaried,Credit card,82400.0,5,Current,Current
+107,2025-10,Salaried,Credit card,82400.0,6,Current,Current
+107,2025-10,Salaried,Credit card,82400.0,7,Current,Current
+107,2025-10,Salaried,Credit card,82400.0,8,Current,Current
+107,2025-10,Salaried,Credit card,82400.0,9,Current,
+108,2025-08,Salaried,Personal loan,148000.0,0,Current,Current
+108,2025-08,Salaried,Personal loan,148000.0,1,Current,Current
+108,2025-08,Salaried,Personal loan,148000.0,2,Current,Current
+108,2025-08,Salaried,Personal loan,148000.0,3,Current,Current
+108,2025-08,Salaried,Personal loan,148000.0,4,Current,Current
+108,2025-08,Salaried,Personal loan,148000.0,5,Current,1-30 DPD
+108,2025-08,Salaried,Personal loan,148000.0,6,1-30 DPD,1-30 DPD
+108,2025-08,Salaried,Personal loan,148000.0,7,1-30 DPD,31-60 DPD
+108,2025-08,Salaried,Personal loan,148000.0,8,31-60 DPD,Current
+108,2025-08,Salaried,Personal loan,148000.0,9,Current,
+109,2025-06,Self-employed,Consumer durable,104400.0,0,Current,Current
+109,2025-06,Self-employed,Consumer durable,104400.0,1,Current,Current
+109,2025-06,Self-employed,Consumer durable,104400.0,2,Current,Current
+109,2025-06,Self-employed,Consumer durable,104400.0,3,Current,Current
+109,2025-06,Self-employed,Consumer durable,104400.0,4,Current,1-30 DPD
+109,2025-06,Self-employed,Consumer durable,104400.0,5,1-30 DPD,1-30 DPD
+109,2025-06,Self-employed,Consumer durable,104400.0,6,1-30 DPD,31-60 DPD
+109,2025-06,Self-employed,Consumer durable,104400.0,7,31-60 DPD,Current
+109,2025-06,Self-employed,Consumer durable,104400.0,8,Current,Current
+109,2025-06,Self-employed,Consumer durable,104400.0,9,Current,
+110,2025-09,Salaried,Personal loan,42500.0,0,Current,Current
+110,2025-09,Salaried,Personal loan,42500.0,1,Current,Current
+110,2025-09,Salaried,Personal loan,42500.0,2,Current,Current
+110,2025-09,Salaried,Personal loan,42500.0,3,Current,Current
+110,2025-09,Salaried,Personal loan,42500.0,4,Current,Current
+110,2025-09,Salaried,Personal loan,42500.0,5,Current,Current
+110,2025-09,Salaried,Personal loan,42500.0,6,Current,Current
+110,2025-09,Salaried,Personal loan,42500.0,7,Current,Current
+110,2025-09,Salaried,Personal loan,42500.0,8,Current,1-30 DPD
+110,2025-09,Salaried,Personal loan,42500.0,9,1-30 DPD,
+111,2025-04,Self-employed,Consumer durable,48300.0,0,Current,Current
+111,2025-04,Self-employed,Consumer durable,48300.0,1,Current,Current
+111,2025-04,Self-employed,Consumer durable,48300.0,2,Current,Current
+111,2025-04,Self-employed,Consumer durable,48300.0,3,Current,Current
+111,2025-04,Self-employed,Consumer durable,48300.0,4,Current,Current
+111,2025-04,Self-employed,Consumer durable,48300.0,5,Current,Current
+111,2025-04,Self-employed,Consumer durable,48300.0,6,Current,Current
+111,2025-04,Self-employed,Consumer durable,48300.0,7,Current,Current
+111,2025-04,Self-employed,Consumer durable,48300.0,8,Current,Current
+111,2025-04,Self-employed,Consumer durable,48300.0,9,Current,
+112,2025-10,Salaried,Credit card,119200.0,0,Current,Current
+112,2025-10,Salaried,Credit card,119200.0,1,Current,Current
+112,2025-10,Salaried,Credit card,119200.0,2,Current,Current
+112,2025-10,Salaried,Credit card,119200.0,3,Current,Current
+112,2025-10,Salaried,Credit card,119200.0,4,Current,Current
+112,2025-10,Salaried,Credit card,119200.0,5,Current,Current
+112,2025-10,Salaried,Credit card,119200.0,6,Current,Current
+112,2025-10,Salaried,Credit card,119200.0,7,Current,Current
+112,2025-10,Salaried,Credit card,119200.0,8,Current,Current
+112,2025-10,Salaried,Credit card,119200.0,9,Current,
+113,2025-07,Salaried,Personal loan,121800.0,0,Current,Current
+113,2025-07,Salaried,Personal loan,121800.0,1,Current,Current
+113,2025-07,Salaried,Personal loan,121800.0,2,Current,Current
+113,2025-07,Salaried,Personal loan,121800.0,3,Current,Current
+113,2025-07,Salaried,Personal loan,121800.0,4,Current,Current
+113,2025-07,Salaried,Personal loan,121800.0,5,Current,1-30 DPD
+113,2025-07,Salaried,Personal loan,121800.0,6,1-30 DPD,Current
+113,2025-07,Salaried,Personal loan,121800.0,7,Current,Current
+113,2025-07,Salaried,Personal loan,121800.0,8,Current,Current
+113,2025-07,Salaried,Personal loan,121800.0,9,Current,
+114,2025-06,Salaried,Credit card,111100.0,0,Current,Current
+114,2025-06,Salaried,Credit card,111100.0,1,Current,Current
+114,2025-06,Salaried,Credit card,111100.0,2,Current,Current
+114,2025-06,Salaried,Credit card,111100.0,3,Current,Current
+114,2025-06,Salaried,Credit card,111100.0,4,Current,Current
+114,2025-06,Salaried,Credit card,111100.0,5,Current,Current
+114,2025-06,Salaried,Credit card,111100.0,6,Current,Current
+114,2025-06,Salaried,Credit card,111100.0,7,Current,Current
+114,2025-06,Salaried,Credit card,111100.0,8,Current,Current
+114,2025-06,Salaried,Credit card,111100.0,9,Current,
+115,2025-07,Salaried,Credit card,80300.0,0,Current,Current
+115,2025-07,Salaried,Credit card,80300.0,1,Current,Current
+115,2025-07,Salaried,Credit card,80300.0,2,Current,Current
+115,2025-07,Salaried,Credit card,80300.0,3,Current,Current
+115,2025-07,Salaried,Credit card,80300.0,4,Current,Current
+115,2025-07,Salaried,Credit card,80300.0,5,Current,Current
+115,2025-07,Salaried,Credit card,80300.0,6,Current,Current
+115,2025-07,Salaried,Credit card,80300.0,7,Current,Current
+115,2025-07,Salaried,Credit card,80300.0,8,Current,1-30 DPD
+115,2025-07,Salaried,Credit card,80300.0,9,1-30 DPD,
+116,2025-07,Self-employed,Personal loan,182000.0,0,Current,Current
+116,2025-07,Self-employed,Personal loan,182000.0,1,Current,Current
+116,2025-07,Self-employed,Personal loan,182000.0,2,Current,Current
+116,2025-07,Self-employed,Personal loan,182000.0,3,Current,Current
+116,2025-07,Self-employed,Personal loan,182000.0,4,Current,1-30 DPD
+116,2025-07,Self-employed,Personal loan,182000.0,5,1-30 DPD,Current
+116,2025-07,Self-employed,Personal loan,182000.0,6,Current,Current
+116,2025-07,Self-employed,Personal loan,182000.0,7,Current,Current
+116,2025-07,Self-employed,Personal loan,182000.0,8,Current,Current
+116,2025-07,Self-employed,Personal loan,182000.0,9,Current,
+117,2025-01,Salaried,Personal loan,138700.0,0,Current,1-30 DPD
+117,2025-01,Salaried,Personal loan,138700.0,1,1-30 DPD,1-30 DPD
+117,2025-01,Salaried,Personal loan,138700.0,2,1-30 DPD,Current
+117,2025-01,Salaried,Personal loan,138700.0,3,Current,Current
+117,2025-01,Salaried,Personal loan,138700.0,4,Current,1-30 DPD
+117,2025-01,Salaried,Personal loan,138700.0,5,1-30 DPD,31-60 DPD
+117,2025-01,Salaried,Personal loan,138700.0,6,31-60 DPD,61-90 DPD
+117,2025-01,Salaried,Personal loan,138700.0,7,61-90 DPD,61-90 DPD
+117,2025-01,Salaried,Personal loan,138700.0,8,61-90 DPD,1-30 DPD
+117,2025-01,Salaried,Personal loan,138700.0,9,1-30 DPD,
+118,2025-02,Salaried,Consumer durable,135600.0,0,Current,Current
+118,2025-02,Salaried,Consumer durable,135600.0,1,Current,Current
+118,2025-02,Salaried,Consumer durable,135600.0,2,Current,Current
+118,2025-02,Salaried,Consumer durable,135600.0,3,Current,Current
+118,2025-02,Salaried,Consumer durable,135600.0,4,Current,Current
+118,2025-02,Salaried,Consumer durable,135600.0,5,Current,Current
+118,2025-02,Salaried,Consumer durable,135600.0,6,Current,Current
+118,2025-02,Salaried,Consumer durable,135600.0,7,Current,Current
+118,2025-02,Salaried,Consumer durable,135600.0,8,Current,1-30 DPD
+118,2025-02,Salaried,Consumer durable,135600.0,9,1-30 DPD,
+119,2025-03,Salaried,Credit card,138800.0,0,Current,1-30 DPD
+119,2025-03,Salaried,Credit card,138800.0,1,1-30 DPD,31-60 DPD
+119,2025-03,Salaried,Credit card,138800.0,2,31-60 DPD,Current
+119,2025-03,Salaried,Credit card,138800.0,3,Current,Current
+119,2025-03,Salaried,Credit card,138800.0,4,Current,Current
+119,2025-03,Salaried,Credit card,138800.0,5,Current,Current
+119,2025-03,Salaried,Credit card,138800.0,6,Current,Current
+119,2025-03,Salaried,Credit card,138800.0,7,Current,Current
+119,2025-03,Salaried,Credit card,138800.0,8,Current,Current
+119,2025-03,Salaried,Credit card,138800.0,9,Current,
+120,2025-02,Self-employed,Credit card,308100.0,0,Current,Current
+120,2025-02,Self-employed,Credit card,308100.0,1,Current,Current
+120,2025-02,Self-employed,Credit card,308100.0,2,Current,Current
+120,2025-02,Self-employed,Credit card,308100.0,3,Current,Current
+120,2025-02,Self-employed,Credit card,308100.0,4,Current,Current
+120,2025-02,Self-employed,Credit card,308100.0,5,Current,Current
+120,2025-02,Self-employed,Credit card,308100.0,6,Current,Current
+120,2025-02,Self-employed,Credit card,308100.0,7,Current,Current
+120,2025-02,Self-employed,Credit card,308100.0,8,Current,Current
+120,2025-02,Self-employed,Credit card,308100.0,9,Current,
+121,2025-06,Salaried,Personal loan,56100.0,0,Current,Current
+121,2025-06,Salaried,Personal loan,56100.0,1,Current,Current
+121,2025-06,Salaried,Personal loan,56100.0,2,Current,Current
+121,2025-06,Salaried,Personal loan,56100.0,3,Current,Current
+121,2025-06,Salaried,Personal loan,56100.0,4,Current,Current
+121,2025-06,Salaried,Personal loan,56100.0,5,Current,Current
+121,2025-06,Salaried,Personal loan,56100.0,6,Current,Current
+121,2025-06,Salaried,Personal loan,56100.0,7,Current,Current
+121,2025-06,Salaried,Personal loan,56100.0,8,Current,Current
+121,2025-06,Salaried,Personal loan,56100.0,9,Current,
+122,2025-09,Self-employed,Credit card,83000.0,0,Current,Current
+122,2025-09,Self-employed,Credit card,83000.0,1,Current,Current
+122,2025-09,Self-employed,Credit card,83000.0,2,Current,1-30 DPD
+122,2025-09,Self-employed,Credit card,83000.0,3,1-30 DPD,Current
+122,2025-09,Self-employed,Credit card,83000.0,4,Current,31-60 DPD
+122,2025-09,Self-employed,Credit card,83000.0,5,31-60 DPD,1-30 DPD
+122,2025-09,Self-employed,Credit card,83000.0,6,1-30 DPD,1-30 DPD
+122,2025-09,Self-employed,Credit card,83000.0,7,1-30 DPD,Current
+122,2025-09,Self-employed,Credit card,83000.0,8,Current,1-30 DPD
+122,2025-09,Self-employed,Credit card,83000.0,9,1-30 DPD,
+123,2025-08,Self-employed,Credit card,87700.0,0,Current,Current
+123,2025-08,Self-employed,Credit card,87700.0,1,Current,Current
+123,2025-08,Self-employed,Credit card,87700.0,2,Current,Current
+123,2025-08,Self-employed,Credit card,87700.0,3,Current,Current
+123,2025-08,Self-employed,Credit card,87700.0,4,Current,Current
+123,2025-08,Self-employed,Credit card,87700.0,5,Current,Current
+123,2025-08,Self-employed,Credit card,87700.0,6,Current,1-30 DPD
+123,2025-08,Self-employed,Credit card,87700.0,7,1-30 DPD,1-30 DPD
+123,2025-08,Self-employed,Credit card,87700.0,8,1-30 DPD,Current
+123,2025-08,Self-employed,Credit card,87700.0,9,Current,
+124,2025-06,Salaried,Personal loan,247100.0,0,Current,Current
+124,2025-06,Salaried,Personal loan,247100.0,1,Current,Current
+124,2025-06,Salaried,Personal loan,247100.0,2,Current,Current
+124,2025-06,Salaried,Personal loan,247100.0,3,Current,Current
+124,2025-06,Salaried,Personal loan,247100.0,4,Current,Current
+124,2025-06,Salaried,Personal loan,247100.0,5,Current,Current
+124,2025-06,Salaried,Personal loan,247100.0,6,Current,Current
+124,2025-06,Salaried,Personal loan,247100.0,7,Current,Current
+124,2025-06,Salaried,Personal loan,247100.0,8,Current,Current
+124,2025-06,Salaried,Personal loan,247100.0,9,Current,
+125,2025-11,Self-employed,Personal loan,85600.0,0,Current,Current
+125,2025-11,Self-employed,Personal loan,85600.0,1,Current,Current
+125,2025-11,Self-employed,Personal loan,85600.0,2,Current,Current
+125,2025-11,Self-employed,Personal loan,85600.0,3,Current,Current
+125,2025-11,Self-employed,Personal loan,85600.0,4,Current,Current
+125,2025-11,Self-employed,Personal loan,85600.0,5,Current,Current
+125,2025-11,Self-employed,Personal loan,85600.0,6,Current,Current
+125,2025-11,Self-employed,Personal loan,85600.0,7,Current,Current
+125,2025-11,Self-employed,Personal loan,85600.0,8,Current,Current
+125,2025-11,Self-employed,Personal loan,85600.0,9,Current,
+126,2025-07,Self-employed,Personal loan,65200.0,0,Current,Current
+126,2025-07,Self-employed,Personal loan,65200.0,1,Current,Current
+126,2025-07,Self-employed,Personal loan,65200.0,2,Current,Current
+126,2025-07,Self-employed,Personal loan,65200.0,3,Current,Current
+126,2025-07,Self-employed,Personal loan,65200.0,4,Current,Current
+126,2025-07,Self-employed,Personal loan,65200.0,5,Current,Current
+126,2025-07,Self-employed,Personal loan,65200.0,6,Current,Current
+126,2025-07,Self-employed,Personal loan,65200.0,7,Current,Current
+126,2025-07,Self-employed,Personal loan,65200.0,8,Current,Current
+126,2025-07,Self-employed,Personal loan,65200.0,9,Current,
+127,2025-01,Salaried,Credit card,101800.0,0,Current,Current
+127,2025-01,Salaried,Credit card,101800.0,1,Current,Current
+127,2025-01,Salaried,Credit card,101800.0,2,Current,Current
+127,2025-01,Salaried,Credit card,101800.0,3,Current,Current
+127,2025-01,Salaried,Credit card,101800.0,4,Current,Current
+127,2025-01,Salaried,Credit card,101800.0,5,Current,Current
+127,2025-01,Salaried,Credit card,101800.0,6,Current,Current
+127,2025-01,Salaried,Credit card,101800.0,7,Current,Current
+127,2025-01,Salaried,Credit card,101800.0,8,Current,Current
+127,2025-01,Salaried,Credit card,101800.0,9,Current,
+128,2025-10,Salaried,Personal loan,116800.0,0,Current,Current
+128,2025-10,Salaried,Personal loan,116800.0,1,Current,Current
+128,2025-10,Salaried,Personal loan,116800.0,2,Current,Current
+128,2025-10,Salaried,Personal loan,116800.0,3,Current,Current
+128,2025-10,Salaried,Personal loan,116800.0,4,Current,Current
+128,2025-10,Salaried,Personal loan,116800.0,5,Current,1-30 DPD
+128,2025-10,Salaried,Personal loan,116800.0,6,1-30 DPD,1-30 DPD
+128,2025-10,Salaried,Personal loan,116800.0,7,1-30 DPD,Current
+128,2025-10,Salaried,Personal loan,116800.0,8,Current,Current
+128,2025-10,Salaried,Personal loan,116800.0,9,Current,
+129,2025-07,Salaried,Consumer durable,237400.0,0,Current,Current
+129,2025-07,Salaried,Consumer durable,237400.0,1,Current,Current
+129,2025-07,Salaried,Consumer durable,237400.0,2,Current,Current
+129,2025-07,Salaried,Consumer durable,237400.0,3,Current,1-30 DPD
+129,2025-07,Salaried,Consumer durable,237400.0,4,1-30 DPD,Current
+129,2025-07,Salaried,Consumer durable,237400.0,5,Current,1-30 DPD
+129,2025-07,Salaried,Consumer durable,237400.0,6,1-30 DPD,Current
+129,2025-07,Salaried,Consumer durable,237400.0,7,Current,Current
+129,2025-07,Salaried,Consumer durable,237400.0,8,Current,Current
+129,2025-07,Salaried,Consumer durable,237400.0,9,Current,
+130,2025-08,Self-employed,Personal loan,85200.0,0,Current,Current
+130,2025-08,Self-employed,Personal loan,85200.0,1,Current,Current
+130,2025-08,Self-employed,Personal loan,85200.0,2,Current,Current
+130,2025-08,Self-employed,Personal loan,85200.0,3,Current,Current
+130,2025-08,Self-employed,Personal loan,85200.0,4,Current,Current
+130,2025-08,Self-employed,Personal loan,85200.0,5,Current,Current
+130,2025-08,Self-employed,Personal loan,85200.0,6,Current,Current
+130,2025-08,Self-employed,Personal loan,85200.0,7,Current,Current
+130,2025-08,Self-employed,Personal loan,85200.0,8,Current,Current
+130,2025-08,Self-employed,Personal loan,85200.0,9,Current,
+131,2025-07,Salaried,Consumer durable,69800.0,0,Current,Current
+131,2025-07,Salaried,Consumer durable,69800.0,1,Current,1-30 DPD
+131,2025-07,Salaried,Consumer durable,69800.0,2,1-30 DPD,Current
+131,2025-07,Salaried,Consumer durable,69800.0,3,Current,Current
+131,2025-07,Salaried,Consumer durable,69800.0,4,Current,Current
+131,2025-07,Salaried,Consumer durable,69800.0,5,Current,Current
+131,2025-07,Salaried,Consumer durable,69800.0,6,Current,Current
+131,2025-07,Salaried,Consumer durable,69800.0,7,Current,Current
+131,2025-07,Salaried,Consumer durable,69800.0,8,Current,Current
+131,2025-07,Salaried,Consumer durable,69800.0,9,Current,
+132,2025-07,Self-employed,Personal loan,60400.0,0,Current,Current
+132,2025-07,Self-employed,Personal loan,60400.0,1,Current,Current
+132,2025-07,Self-employed,Personal loan,60400.0,2,Current,Current
+132,2025-07,Self-employed,Personal loan,60400.0,3,Current,Current
+132,2025-07,Self-employed,Personal loan,60400.0,4,Current,Current
+132,2025-07,Self-employed,Personal loan,60400.0,5,Current,Current
+132,2025-07,Self-employed,Personal loan,60400.0,6,Current,1-30 DPD
+132,2025-07,Self-employed,Personal loan,60400.0,7,1-30 DPD,31-60 DPD
+132,2025-07,Self-employed,Personal loan,60400.0,8,31-60 DPD,61-90 DPD
+132,2025-07,Self-employed,Personal loan,60400.0,9,61-90 DPD,
+133,2025-02,Salaried,Credit card,87200.0,0,Current,Current
+133,2025-02,Salaried,Credit card,87200.0,1,Current,Current
+133,2025-02,Salaried,Credit card,87200.0,2,Current,Current
+133,2025-02,Salaried,Credit card,87200.0,3,Current,Current
+133,2025-02,Salaried,Credit card,87200.0,4,Current,Current
+133,2025-02,Salaried,Credit card,87200.0,5,Current,Current
+133,2025-02,Salaried,Credit card,87200.0,6,Current,Current
+133,2025-02,Salaried,Credit card,87200.0,7,Current,31-60 DPD
+133,2025-02,Salaried,Credit card,87200.0,8,31-60 DPD,Current
+133,2025-02,Salaried,Credit card,87200.0,9,Current,
+134,2025-07,Salaried,Credit card,577400.0,0,Current,Current
+134,2025-07,Salaried,Credit card,577400.0,1,Current,Current
+134,2025-07,Salaried,Credit card,577400.0,2,Current,1-30 DPD
+134,2025-07,Salaried,Credit card,577400.0,3,1-30 DPD,1-30 DPD
+134,2025-07,Salaried,Credit card,577400.0,4,1-30 DPD,1-30 DPD
+134,2025-07,Salaried,Credit card,577400.0,5,1-30 DPD,Current
+134,2025-07,Salaried,Credit card,577400.0,6,Current,Current
+134,2025-07,Salaried,Credit card,577400.0,7,Current,1-30 DPD
+134,2025-07,Salaried,Credit card,577400.0,8,1-30 DPD,1-30 DPD
+134,2025-07,Salaried,Credit card,577400.0,9,1-30 DPD,
+135,2025-10,Salaried,Credit card,139900.0,0,Current,Current
+135,2025-10,Salaried,Credit card,139900.0,1,Current,Current
+135,2025-10,Salaried,Credit card,139900.0,2,Current,Current
+135,2025-10,Salaried,Credit card,139900.0,3,Current,Current
+135,2025-10,Salaried,Credit card,139900.0,4,Current,Current
+135,2025-10,Salaried,Credit card,139900.0,5,Current,Current
+135,2025-10,Salaried,Credit card,139900.0,6,Current,Current
+135,2025-10,Salaried,Credit card,139900.0,7,Current,Current
+135,2025-10,Salaried,Credit card,139900.0,8,Current,Current
+135,2025-10,Salaried,Credit card,139900.0,9,Current,
+136,2025-04,Self-employed,Consumer durable,161000.0,0,Current,Current
+136,2025-04,Self-employed,Consumer durable,161000.0,1,Current,Current
+136,2025-04,Self-employed,Consumer durable,161000.0,2,Current,Current
+136,2025-04,Self-employed,Consumer durable,161000.0,3,Current,Current
+136,2025-04,Self-employed,Consumer durable,161000.0,4,Current,Current
+136,2025-04,Self-employed,Consumer durable,161000.0,5,Current,Current
+136,2025-04,Self-employed,Consumer durable,161000.0,6,Current,Current
+136,2025-04,Self-employed,Consumer durable,161000.0,7,Current,Current
+136,2025-04,Self-employed,Consumer durable,161000.0,8,Current,Current
+136,2025-04,Self-employed,Consumer durable,161000.0,9,Current,
+137,2025-08,Salaried,Personal loan,109100.0,0,Current,Current
+137,2025-08,Salaried,Personal loan,109100.0,1,Current,Current
+137,2025-08,Salaried,Personal loan,109100.0,2,Current,Current
+137,2025-08,Salaried,Personal loan,109100.0,3,Current,Current
+137,2025-08,Salaried,Personal loan,109100.0,4,Current,Current
+137,2025-08,Salaried,Personal loan,109100.0,5,Current,Current
+137,2025-08,Salaried,Personal loan,109100.0,6,Current,Current
+137,2025-08,Salaried,Personal loan,109100.0,7,Current,Current
+137,2025-08,Salaried,Personal loan,109100.0,8,Current,Current
+137,2025-08,Salaried,Personal loan,109100.0,9,Current,
+138,2025-01,Self-employed,Personal loan,119300.0,0,Current,Current
+138,2025-01,Self-employed,Personal loan,119300.0,1,Current,Current
+138,2025-01,Self-employed,Personal loan,119300.0,2,Current,Current
+138,2025-01,Self-employed,Personal loan,119300.0,3,Current,Current
+138,2025-01,Self-employed,Personal loan,119300.0,4,Current,1-30 DPD
+138,2025-01,Self-employed,Personal loan,119300.0,5,1-30 DPD,61-90 DPD
+138,2025-01,Self-employed,Personal loan,119300.0,6,61-90 DPD,Current
+138,2025-01,Self-employed,Personal loan,119300.0,7,Current,Current
+138,2025-01,Self-employed,Personal loan,119300.0,8,Current,1-30 DPD
+138,2025-01,Self-employed,Personal loan,119300.0,9,1-30 DPD,
+139,2025-05,Salaried,Personal loan,181900.0,0,Current,Current
+139,2025-05,Salaried,Personal loan,181900.0,1,Current,Current
+139,2025-05,Salaried,Personal loan,181900.0,2,Current,Current
+139,2025-05,Salaried,Personal loan,181900.0,3,Current,Current
+139,2025-05,Salaried,Personal loan,181900.0,4,Current,Current
+139,2025-05,Salaried,Personal loan,181900.0,5,Current,Current
+139,2025-05,Salaried,Personal loan,181900.0,6,Current,Current
+139,2025-05,Salaried,Personal loan,181900.0,7,Current,Current
+139,2025-05,Salaried,Personal loan,181900.0,8,Current,Current
+139,2025-05,Salaried,Personal loan,181900.0,9,Current,
+140,2025-06,Salaried,Credit card,157300.0,0,Current,Current
+140,2025-06,Salaried,Credit card,157300.0,1,Current,Current
+140,2025-06,Salaried,Credit card,157300.0,2,Current,Current
+140,2025-06,Salaried,Credit card,157300.0,3,Current,Current
+140,2025-06,Salaried,Credit card,157300.0,4,Current,Current
+140,2025-06,Salaried,Credit card,157300.0,5,Current,Current
+140,2025-06,Salaried,Credit card,157300.0,6,Current,Current
+140,2025-06,Salaried,Credit card,157300.0,7,Current,Current
+140,2025-06,Salaried,Credit card,157300.0,8,Current,Current
+140,2025-06,Salaried,Credit card,157300.0,9,Current,
+141,2025-12,Salaried,Consumer durable,136900.0,0,Current,Current
+141,2025-12,Salaried,Consumer durable,136900.0,1,Current,Current
+141,2025-12,Salaried,Consumer durable,136900.0,2,Current,Current
+141,2025-12,Salaried,Consumer durable,136900.0,3,Current,Current
+141,2025-12,Salaried,Consumer durable,136900.0,4,Current,Current
+141,2025-12,Salaried,Consumer durable,136900.0,5,Current,Current
+141,2025-12,Salaried,Consumer durable,136900.0,6,Current,Current
+141,2025-12,Salaried,Consumer durable,136900.0,7,Current,1-30 DPD
+141,2025-12,Salaried,Consumer durable,136900.0,8,1-30 DPD,1-30 DPD
+141,2025-12,Salaried,Consumer durable,136900.0,9,1-30 DPD,
+142,2025-03,Self-employed,Personal loan,110200.0,0,Current,Current
+142,2025-03,Self-employed,Personal loan,110200.0,1,Current,Current
+142,2025-03,Self-employed,Personal loan,110200.0,2,Current,Current
+142,2025-03,Self-employed,Personal loan,110200.0,3,Current,Current
+142,2025-03,Self-employed,Personal loan,110200.0,4,Current,Current
+142,2025-03,Self-employed,Personal loan,110200.0,5,Current,Current
+142,2025-03,Self-employed,Personal loan,110200.0,6,Current,Current
+142,2025-03,Self-employed,Personal loan,110200.0,7,Current,Current
+142,2025-03,Self-employed,Personal loan,110200.0,8,Current,Current
+142,2025-03,Self-employed,Personal loan,110200.0,9,Current,
+143,2025-04,Salaried,Credit card,86800.0,0,Current,Current
+143,2025-04,Salaried,Credit card,86800.0,1,Current,Current
+143,2025-04,Salaried,Credit card,86800.0,2,Current,Current
+143,2025-04,Salaried,Credit card,86800.0,3,Current,Current
+143,2025-04,Salaried,Credit card,86800.0,4,Current,Current
+143,2025-04,Salaried,Credit card,86800.0,5,Current,Current
+143,2025-04,Salaried,Credit card,86800.0,6,Current,Current
+143,2025-04,Salaried,Credit card,86800.0,7,Current,Current
+143,2025-04,Salaried,Credit card,86800.0,8,Current,Current
+143,2025-04,Salaried,Credit card,86800.0,9,Current,
+144,2025-05,Self-employed,Personal loan,143700.0,0,Current,Current
+144,2025-05,Self-employed,Personal loan,143700.0,1,Current,Current
+144,2025-05,Self-employed,Personal loan,143700.0,2,Current,Current
+144,2025-05,Self-employed,Personal loan,143700.0,3,Current,Current
+144,2025-05,Self-employed,Personal loan,143700.0,4,Current,Current
+144,2025-05,Self-employed,Personal loan,143700.0,5,Current,Current
+144,2025-05,Self-employed,Personal loan,143700.0,6,Current,Current
+144,2025-05,Self-employed,Personal loan,143700.0,7,Current,Current
+144,2025-05,Self-employed,Personal loan,143700.0,8,Current,Current
+144,2025-05,Self-employed,Personal loan,143700.0,9,Current,
+145,2025-12,Salaried,Consumer durable,115200.0,0,Current,1-30 DPD
+145,2025-12,Salaried,Consumer durable,115200.0,1,1-30 DPD,Current
+145,2025-12,Salaried,Consumer durable,115200.0,2,Current,Current
+145,2025-12,Salaried,Consumer durable,115200.0,3,Current,Current
+145,2025-12,Salaried,Consumer durable,115200.0,4,Current,Current
+145,2025-12,Salaried,Consumer durable,115200.0,5,Current,Current
+145,2025-12,Salaried,Consumer durable,115200.0,6,Current,Current
+145,2025-12,Salaried,Consumer durable,115200.0,7,Current,Current
+145,2025-12,Salaried,Consumer durable,115200.0,8,Current,Current
+145,2025-12,Salaried,Consumer durable,115200.0,9,Current,
+146,2025-11,Self-employed,Personal loan,436400.0,0,Current,1-30 DPD
+146,2025-11,Self-employed,Personal loan,436400.0,1,1-30 DPD,61-90 DPD
+146,2025-11,Self-employed,Personal loan,436400.0,2,61-90 DPD,61-90 DPD
+146,2025-11,Self-employed,Personal loan,436400.0,3,61-90 DPD,90+ DPD
+146,2025-11,Self-employed,Personal loan,436400.0,4,90+ DPD,90+ DPD
+146,2025-11,Self-employed,Personal loan,436400.0,5,90+ DPD,90+ DPD
+146,2025-11,Self-employed,Personal loan,436400.0,6,90+ DPD,90+ DPD
+146,2025-11,Self-employed,Personal loan,436400.0,7,90+ DPD,1-30 DPD
+146,2025-11,Self-employed,Personal loan,436400.0,8,1-30 DPD,Current
+146,2025-11,Self-employed,Personal loan,436400.0,9,Current,
+147,2025-01,Salaried,Consumer durable,216000.0,0,Current,Current
+147,2025-01,Salaried,Consumer durable,216000.0,1,Current,Current
+147,2025-01,Salaried,Consumer durable,216000.0,2,Current,Current
+147,2025-01,Salaried,Consumer durable,216000.0,3,Current,Current
+147,2025-01,Salaried,Consumer durable,216000.0,4,Current,Current
+147,2025-01,Salaried,Consumer durable,216000.0,5,Current,Current
+147,2025-01,Salaried,Consumer durable,216000.0,6,Current,Current
+147,2025-01,Salaried,Consumer durable,216000.0,7,Current,Current
+147,2025-01,Salaried,Consumer durable,216000.0,8,Current,Current
+147,2025-01,Salaried,Consumer durable,216000.0,9,Current,
+148,2025-03,Salaried,Credit card,70400.0,0,Current,Current
+148,2025-03,Salaried,Credit card,70400.0,1,Current,Current
+148,2025-03,Salaried,Credit card,70400.0,2,Current,Current
+148,2025-03,Salaried,Credit card,70400.0,3,Current,Current
+148,2025-03,Salaried,Credit card,70400.0,4,Current,Current
+148,2025-03,Salaried,Credit card,70400.0,5,Current,Current
+148,2025-03,Salaried,Credit card,70400.0,6,Current,Current
+148,2025-03,Salaried,Credit card,70400.0,7,Current,1-30 DPD
+148,2025-03,Salaried,Credit card,70400.0,8,1-30 DPD,31-60 DPD
+148,2025-03,Salaried,Credit card,70400.0,9,31-60 DPD,
+149,2025-10,Salaried,Consumer durable,51000.0,0,Current,1-30 DPD
+149,2025-10,Salaried,Consumer durable,51000.0,1,1-30 DPD,Current
+149,2025-10,Salaried,Consumer durable,51000.0,2,Current,Current
+149,2025-10,Salaried,Consumer durable,51000.0,3,Current,Current
+149,2025-10,Salaried,Consumer durable,51000.0,4,Current,Current
+149,2025-10,Salaried,Consumer durable,51000.0,5,Current,Current
+149,2025-10,Salaried,Consumer durable,51000.0,6,Current,1-30 DPD
+149,2025-10,Salaried,Consumer durable,51000.0,7,1-30 DPD,Current
+149,2025-10,Salaried,Consumer durable,51000.0,8,Current,Current
+149,2025-10,Salaried,Consumer durable,51000.0,9,Current,
+150,2025-01,Salaried,Credit card,84200.0,0,Current,Current
+150,2025-01,Salaried,Credit card,84200.0,1,Current,Current
+150,2025-01,Salaried,Credit card,84200.0,2,Current,Current
+150,2025-01,Salaried,Credit card,84200.0,3,Current,1-30 DPD
+150,2025-01,Salaried,Credit card,84200.0,4,1-30 DPD,Current
+150,2025-01,Salaried,Credit card,84200.0,5,Current,Current
+150,2025-01,Salaried,Credit card,84200.0,6,Current,Current
+150,2025-01,Salaried,Credit card,84200.0,7,Current,Current
+150,2025-01,Salaried,Credit card,84200.0,8,Current,Current
+150,2025-01,Salaried,Credit card,84200.0,9,Current,
+151,2025-11,Salaried,Personal loan,54000.0,0,Current,Current
+151,2025-11,Salaried,Personal loan,54000.0,1,Current,Current
+151,2025-11,Salaried,Personal loan,54000.0,2,Current,1-30 DPD
+151,2025-11,Salaried,Personal loan,54000.0,3,1-30 DPD,Current
+151,2025-11,Salaried,Personal loan,54000.0,4,Current,1-30 DPD
+151,2025-11,Salaried,Personal loan,54000.0,5,1-30 DPD,1-30 DPD
+151,2025-11,Salaried,Personal loan,54000.0,6,1-30 DPD,1-30 DPD
+151,2025-11,Salaried,Personal loan,54000.0,7,1-30 DPD,1-30 DPD
+151,2025-11,Salaried,Personal loan,54000.0,8,1-30 DPD,Current
+151,2025-11,Salaried,Personal loan,54000.0,9,Current,
+152,2025-04,Salaried,Consumer durable,81000.0,0,Current,Current
+152,2025-04,Salaried,Consumer durable,81000.0,1,Current,Current
+152,2025-04,Salaried,Consumer durable,81000.0,2,Current,1-30 DPD
+152,2025-04,Salaried,Consumer durable,81000.0,3,1-30 DPD,31-60 DPD
+152,2025-04,Salaried,Consumer durable,81000.0,4,31-60 DPD,61-90 DPD
+152,2025-04,Salaried,Consumer durable,81000.0,5,61-90 DPD,90+ DPD
+152,2025-04,Salaried,Consumer durable,81000.0,6,90+ DPD,90+ DPD
+152,2025-04,Salaried,Consumer durable,81000.0,7,90+ DPD,90+ DPD
+152,2025-04,Salaried,Consumer durable,81000.0,8,90+ DPD,90+ DPD
+152,2025-04,Salaried,Consumer durable,81000.0,9,90+ DPD,
+153,2025-12,Salaried,Credit card,58100.0,0,Current,Current
+153,2025-12,Salaried,Credit card,58100.0,1,Current,Current
+153,2025-12,Salaried,Credit card,58100.0,2,Current,Current
+153,2025-12,Salaried,Credit card,58100.0,3,Current,Current
+153,2025-12,Salaried,Credit card,58100.0,4,Current,1-30 DPD
+153,2025-12,Salaried,Credit card,58100.0,5,1-30 DPD,Current
+153,2025-12,Salaried,Credit card,58100.0,6,Current,Current
+153,2025-12,Salaried,Credit card,58100.0,7,Current,Current
+153,2025-12,Salaried,Credit card,58100.0,8,Current,Current
+153,2025-12,Salaried,Credit card,58100.0,9,Current,
+154,2025-04,Self-employed,Personal loan,88200.0,0,Current,Current
+154,2025-04,Self-employed,Personal loan,88200.0,1,Current,Current
+154,2025-04,Self-employed,Personal loan,88200.0,2,Current,Current
+154,2025-04,Self-employed,Personal loan,88200.0,3,Current,Current
+154,2025-04,Self-employed,Personal loan,88200.0,4,Current,Current
+154,2025-04,Self-employed,Personal loan,88200.0,5,Current,Current
+154,2025-04,Self-employed,Personal loan,88200.0,6,Current,Current
+154,2025-04,Self-employed,Personal loan,88200.0,7,Current,Current
+154,2025-04,Self-employed,Personal loan,88200.0,8,Current,Current
+154,2025-04,Self-employed,Personal loan,88200.0,9,Current,
+155,2025-06,Salaried,Credit card,88900.0,0,Current,Current
+155,2025-06,Salaried,Credit card,88900.0,1,Current,Current
+155,2025-06,Salaried,Credit card,88900.0,2,Current,Current
+155,2025-06,Salaried,Credit card,88900.0,3,Current,Current
+155,2025-06,Salaried,Credit card,88900.0,4,Current,Current
+155,2025-06,Salaried,Credit card,88900.0,5,Current,Current
+155,2025-06,Salaried,Credit card,88900.0,6,Current,Current
+155,2025-06,Salaried,Credit card,88900.0,7,Current,Current
+155,2025-06,Salaried,Credit card,88900.0,8,Current,Current
+155,2025-06,Salaried,Credit card,88900.0,9,Current,
+156,2025-08,Self-employed,Consumer durable,120000.0,0,Current,Current
+156,2025-08,Self-employed,Consumer durable,120000.0,1,Current,Current
+156,2025-08,Self-employed,Consumer durable,120000.0,2,Current,Current
+156,2025-08,Self-employed,Consumer durable,120000.0,3,Current,Current
+156,2025-08,Self-employed,Consumer durable,120000.0,4,Current,1-30 DPD
+156,2025-08,Self-employed,Consumer durable,120000.0,5,1-30 DPD,Current
+156,2025-08,Self-employed,Consumer durable,120000.0,6,Current,Current
+156,2025-08,Self-employed,Consumer durable,120000.0,7,Current,Current
+156,2025-08,Self-employed,Consumer durable,120000.0,8,Current,Current
+156,2025-08,Self-employed,Consumer durable,120000.0,9,Current,
+157,2025-02,Salaried,Credit card,95400.0,0,Current,Current
+157,2025-02,Salaried,Credit card,95400.0,1,Current,Current
+157,2025-02,Salaried,Credit card,95400.0,2,Current,Current
+157,2025-02,Salaried,Credit card,95400.0,3,Current,Current
+157,2025-02,Salaried,Credit card,95400.0,4,Current,Current
+157,2025-02,Salaried,Credit card,95400.0,5,Current,Current
+157,2025-02,Salaried,Credit card,95400.0,6,Current,Current
+157,2025-02,Salaried,Credit card,95400.0,7,Current,Current
+157,2025-02,Salaried,Credit card,95400.0,8,Current,1-30 DPD
+157,2025-02,Salaried,Credit card,95400.0,9,1-30 DPD,
+158,2025-07,Salaried,Personal loan,60700.0,0,Current,Current
+158,2025-07,Salaried,Personal loan,60700.0,1,Current,Current
+158,2025-07,Salaried,Personal loan,60700.0,2,Current,1-30 DPD
+158,2025-07,Salaried,Personal loan,60700.0,3,1-30 DPD,31-60 DPD
+158,2025-07,Salaried,Personal loan,60700.0,4,31-60 DPD,Current
+158,2025-07,Salaried,Personal loan,60700.0,5,Current,Current
+158,2025-07,Salaried,Personal loan,60700.0,6,Current,Current
+158,2025-07,Salaried,Personal loan,60700.0,7,Current,Current
+158,2025-07,Salaried,Personal loan,60700.0,8,Current,Current
+158,2025-07,Salaried,Personal loan,60700.0,9,Current,
+159,2025-07,Salaried,Consumer durable,240300.0,0,Current,Current
+159,2025-07,Salaried,Consumer durable,240300.0,1,Current,Current
+159,2025-07,Salaried,Consumer durable,240300.0,2,Current,Current
+159,2025-07,Salaried,Consumer durable,240300.0,3,Current,Current
+159,2025-07,Salaried,Consumer durable,240300.0,4,Current,Current
+159,2025-07,Salaried,Consumer durable,240300.0,5,Current,Current
+159,2025-07,Salaried,Consumer durable,240300.0,6,Current,Current
+159,2025-07,Salaried,Consumer durable,240300.0,7,Current,Current
+159,2025-07,Salaried,Consumer durable,240300.0,8,Current,Current
+159,2025-07,Salaried,Consumer durable,240300.0,9,Current,
+160,2025-10,Salaried,Personal loan,141800.0,0,Current,Current
+160,2025-10,Salaried,Personal loan,141800.0,1,Current,Current
+160,2025-10,Salaried,Personal loan,141800.0,2,Current,Current
+160,2025-10,Salaried,Personal loan,141800.0,3,Current,Current
+160,2025-10,Salaried,Personal loan,141800.0,4,Current,Current
+160,2025-10,Salaried,Personal loan,141800.0,5,Current,Current
+160,2025-10,Salaried,Personal loan,141800.0,6,Current,1-30 DPD
+160,2025-10,Salaried,Personal loan,141800.0,7,1-30 DPD,Current
+160,2025-10,Salaried,Personal loan,141800.0,8,Current,Current
+160,2025-10,Salaried,Personal loan,141800.0,9,Current,
+161,2025-12,Salaried,Personal loan,76600.0,0,Current,1-30 DPD
+161,2025-12,Salaried,Personal loan,76600.0,1,1-30 DPD,Current
+161,2025-12,Salaried,Personal loan,76600.0,2,Current,Current
+161,2025-12,Salaried,Personal loan,76600.0,3,Current,Current
+161,2025-12,Salaried,Personal loan,76600.0,4,Current,Current
+161,2025-12,Salaried,Personal loan,76600.0,5,Current,Current
+161,2025-12,Salaried,Personal loan,76600.0,6,Current,1-30 DPD
+161,2025-12,Salaried,Personal loan,76600.0,7,1-30 DPD,Current
+161,2025-12,Salaried,Personal loan,76600.0,8,Current,Current
+161,2025-12,Salaried,Personal loan,76600.0,9,Current,
+162,2025-08,Self-employed,Personal loan,61300.0,0,Current,Current
+162,2025-08,Self-employed,Personal loan,61300.0,1,Current,Current
+162,2025-08,Self-employed,Personal loan,61300.0,2,Current,Current
+162,2025-08,Self-employed,Personal loan,61300.0,3,Current,Current
+162,2025-08,Self-employed,Personal loan,61300.0,4,Current,1-30 DPD
+162,2025-08,Self-employed,Personal loan,61300.0,5,1-30 DPD,1-30 DPD
+162,2025-08,Self-employed,Personal loan,61300.0,6,1-30 DPD,1-30 DPD
+162,2025-08,Self-employed,Personal loan,61300.0,7,1-30 DPD,31-60 DPD
+162,2025-08,Self-employed,Personal loan,61300.0,8,31-60 DPD,Current
+162,2025-08,Self-employed,Personal loan,61300.0,9,Current,
+163,2025-05,Self-employed,Personal loan,42000.0,0,Current,Current
+163,2025-05,Self-employed,Personal loan,42000.0,1,Current,Current
+163,2025-05,Self-employed,Personal loan,42000.0,2,Current,Current
+163,2025-05,Self-employed,Personal loan,42000.0,3,Current,Current
+163,2025-05,Self-employed,Personal loan,42000.0,4,Current,Current
+163,2025-05,Self-employed,Personal loan,42000.0,5,Current,Current
+163,2025-05,Self-employed,Personal loan,42000.0,6,Current,Current
+163,2025-05,Self-employed,Personal loan,42000.0,7,Current,Current
+163,2025-05,Self-employed,Personal loan,42000.0,8,Current,Current
+163,2025-05,Self-employed,Personal loan,42000.0,9,Current,
+164,2025-05,Salaried,Credit card,40100.0,0,Current,Current
+164,2025-05,Salaried,Credit card,40100.0,1,Current,Current
+164,2025-05,Salaried,Credit card,40100.0,2,Current,Current
+164,2025-05,Salaried,Credit card,40100.0,3,Current,Current
+164,2025-05,Salaried,Credit card,40100.0,4,Current,Current
+164,2025-05,Salaried,Credit card,40100.0,5,Current,Current
+164,2025-05,Salaried,Credit card,40100.0,6,Current,Current
+164,2025-05,Salaried,Credit card,40100.0,7,Current,1-30 DPD
+164,2025-05,Salaried,Credit card,40100.0,8,1-30 DPD,Current
+164,2025-05,Salaried,Credit card,40100.0,9,Current,
+165,2025-06,Salaried,Personal loan,215500.0,0,Current,Current
+165,2025-06,Salaried,Personal loan,215500.0,1,Current,Current
+165,2025-06,Salaried,Personal loan,215500.0,2,Current,Current
+165,2025-06,Salaried,Personal loan,215500.0,3,Current,Current
+165,2025-06,Salaried,Personal loan,215500.0,4,Current,Current
+165,2025-06,Salaried,Personal loan,215500.0,5,Current,Current
+165,2025-06,Salaried,Personal loan,215500.0,6,Current,1-30 DPD
+165,2025-06,Salaried,Personal loan,215500.0,7,1-30 DPD,Current
+165,2025-06,Salaried,Personal loan,215500.0,8,Current,Current
+165,2025-06,Salaried,Personal loan,215500.0,9,Current,
+166,2025-10,Salaried,Personal loan,201200.0,0,Current,Current
+166,2025-10,Salaried,Personal loan,201200.0,1,Current,Current
+166,2025-10,Salaried,Personal loan,201200.0,2,Current,Current
+166,2025-10,Salaried,Personal loan,201200.0,3,Current,Current
+166,2025-10,Salaried,Personal loan,201200.0,4,Current,31-60 DPD
+166,2025-10,Salaried,Personal loan,201200.0,5,31-60 DPD,31-60 DPD
+166,2025-10,Salaried,Personal loan,201200.0,6,31-60 DPD,90+ DPD
+166,2025-10,Salaried,Personal loan,201200.0,7,90+ DPD,61-90 DPD
+166,2025-10,Salaried,Personal loan,201200.0,8,61-90 DPD,61-90 DPD
+166,2025-10,Salaried,Personal loan,201200.0,9,61-90 DPD,
+167,2025-04,Salaried,Personal loan,74600.0,0,Current,Current
+167,2025-04,Salaried,Personal loan,74600.0,1,Current,Current
+167,2025-04,Salaried,Personal loan,74600.0,2,Current,Current
+167,2025-04,Salaried,Personal loan,74600.0,3,Current,Current
+167,2025-04,Salaried,Personal loan,74600.0,4,Current,Current
+167,2025-04,Salaried,Personal loan,74600.0,5,Current,Current
+167,2025-04,Salaried,Personal loan,74600.0,6,Current,Current
+167,2025-04,Salaried,Personal loan,74600.0,7,Current,Current
+167,2025-04,Salaried,Personal loan,74600.0,8,Current,Current
+167,2025-04,Salaried,Personal loan,74600.0,9,Current,
+168,2025-03,Salaried,Consumer durable,265100.0,0,Current,Current
+168,2025-03,Salaried,Consumer durable,265100.0,1,Current,Current
+168,2025-03,Salaried,Consumer durable,265100.0,2,Current,Current
+168,2025-03,Salaried,Consumer durable,265100.0,3,Current,Current
+168,2025-03,Salaried,Consumer durable,265100.0,4,Current,Current
+168,2025-03,Salaried,Consumer durable,265100.0,5,Current,Current
+168,2025-03,Salaried,Consumer durable,265100.0,6,Current,1-30 DPD
+168,2025-03,Salaried,Consumer durable,265100.0,7,1-30 DPD,Current
+168,2025-03,Salaried,Consumer durable,265100.0,8,Current,Current
+168,2025-03,Salaried,Consumer durable,265100.0,9,Current,
+169,2025-05,Salaried,Credit card,162900.0,0,Current,Current
+169,2025-05,Salaried,Credit card,162900.0,1,Current,Current
+169,2025-05,Salaried,Credit card,162900.0,2,Current,Current
+169,2025-05,Salaried,Credit card,162900.0,3,Current,Current
+169,2025-05,Salaried,Credit card,162900.0,4,Current,Current
+169,2025-05,Salaried,Credit card,162900.0,5,Current,1-30 DPD
+169,2025-05,Salaried,Credit card,162900.0,6,1-30 DPD,1-30 DPD
+169,2025-05,Salaried,Credit card,162900.0,7,1-30 DPD,Current
+169,2025-05,Salaried,Credit card,162900.0,8,Current,Current
+169,2025-05,Salaried,Credit card,162900.0,9,Current,
+170,2025-01,Salaried,Credit card,124500.0,0,Current,Current
+170,2025-01,Salaried,Credit card,124500.0,1,Current,Current
+170,2025-01,Salaried,Credit card,124500.0,2,Current,Current
+170,2025-01,Salaried,Credit card,124500.0,3,Current,Current
+170,2025-01,Salaried,Credit card,124500.0,4,Current,Current
+170,2025-01,Salaried,Credit card,124500.0,5,Current,Current
+170,2025-01,Salaried,Credit card,124500.0,6,Current,Current
+170,2025-01,Salaried,Credit card,124500.0,7,Current,Current
+170,2025-01,Salaried,Credit card,124500.0,8,Current,Current
+170,2025-01,Salaried,Credit card,124500.0,9,Current,
+171,2025-02,Salaried,Credit card,191000.0,0,Current,Current
+171,2025-02,Salaried,Credit card,191000.0,1,Current,Current
+171,2025-02,Salaried,Credit card,191000.0,2,Current,Current
+171,2025-02,Salaried,Credit card,191000.0,3,Current,Current
+171,2025-02,Salaried,Credit card,191000.0,4,Current,Current
+171,2025-02,Salaried,Credit card,191000.0,5,Current,Current
+171,2025-02,Salaried,Credit card,191000.0,6,Current,Current
+171,2025-02,Salaried,Credit card,191000.0,7,Current,31-60 DPD
+171,2025-02,Salaried,Credit card,191000.0,8,31-60 DPD,31-60 DPD
+171,2025-02,Salaried,Credit card,191000.0,9,31-60 DPD,
+172,2025-02,Self-employed,Personal loan,163100.0,0,Current,Current
+172,2025-02,Self-employed,Personal loan,163100.0,1,Current,Current
+172,2025-02,Self-employed,Personal loan,163100.0,2,Current,Current
+172,2025-02,Self-employed,Personal loan,163100.0,3,Current,Current
+172,2025-02,Self-employed,Personal loan,163100.0,4,Current,Current
+172,2025-02,Self-employed,Personal loan,163100.0,5,Current,Current
+172,2025-02,Self-employed,Personal loan,163100.0,6,Current,Current
+172,2025-02,Self-employed,Personal loan,163100.0,7,Current,Current
+172,2025-02,Self-employed,Personal loan,163100.0,8,Current,Current
+172,2025-02,Self-employed,Personal loan,163100.0,9,Current,
+173,2025-10,Salaried,Consumer durable,120600.0,0,Current,Current
+173,2025-10,Salaried,Consumer durable,120600.0,1,Current,1-30 DPD
+173,2025-10,Salaried,Consumer durable,120600.0,2,1-30 DPD,31-60 DPD
+173,2025-10,Salaried,Consumer durable,120600.0,3,31-60 DPD,Current
+173,2025-10,Salaried,Consumer durable,120600.0,4,Current,Current
+173,2025-10,Salaried,Consumer durable,120600.0,5,Current,Current
+173,2025-10,Salaried,Consumer durable,120600.0,6,Current,Current
+173,2025-10,Salaried,Consumer durable,120600.0,7,Current,Current
+173,2025-10,Salaried,Consumer durable,120600.0,8,Current,Current
+173,2025-10,Salaried,Consumer durable,120600.0,9,Current,
+174,2025-09,Salaried,Personal loan,93300.0,0,Current,1-30 DPD
+174,2025-09,Salaried,Personal loan,93300.0,1,1-30 DPD,Current
+174,2025-09,Salaried,Personal loan,93300.0,2,Current,Current
+174,2025-09,Salaried,Personal loan,93300.0,3,Current,Current
+174,2025-09,Salaried,Personal loan,93300.0,4,Current,Current
+174,2025-09,Salaried,Personal loan,93300.0,5,Current,Current
+174,2025-09,Salaried,Personal loan,93300.0,6,Current,Current
+174,2025-09,Salaried,Personal loan,93300.0,7,Current,Current
+174,2025-09,Salaried,Personal loan,93300.0,8,Current,Current
+174,2025-09,Salaried,Personal loan,93300.0,9,Current,
+175,2025-09,Self-employed,Personal loan,101800.0,0,Current,Current
+175,2025-09,Self-employed,Personal loan,101800.0,1,Current,Current
+175,2025-09,Self-employed,Personal loan,101800.0,2,Current,Current
+175,2025-09,Self-employed,Personal loan,101800.0,3,Current,Current
+175,2025-09,Self-employed,Personal loan,101800.0,4,Current,Current
+175,2025-09,Self-employed,Personal loan,101800.0,5,Current,Current
+175,2025-09,Self-employed,Personal loan,101800.0,6,Current,Current
+175,2025-09,Self-employed,Personal loan,101800.0,7,Current,Current
+175,2025-09,Self-employed,Personal loan,101800.0,8,Current,1-30 DPD
+175,2025-09,Self-employed,Personal loan,101800.0,9,1-30 DPD,
+176,2025-06,Self-employed,Personal loan,38400.0,0,Current,Current
+176,2025-06,Self-employed,Personal loan,38400.0,1,Current,Current
+176,2025-06,Self-employed,Personal loan,38400.0,2,Current,Current
+176,2025-06,Self-employed,Personal loan,38400.0,3,Current,1-30 DPD
+176,2025-06,Self-employed,Personal loan,38400.0,4,1-30 DPD,31-60 DPD
+176,2025-06,Self-employed,Personal loan,38400.0,5,31-60 DPD,61-90 DPD
+176,2025-06,Self-employed,Personal loan,38400.0,6,61-90 DPD,61-90 DPD
+176,2025-06,Self-employed,Personal loan,38400.0,7,61-90 DPD,90+ DPD
+176,2025-06,Self-employed,Personal loan,38400.0,8,90+ DPD,90+ DPD
+176,2025-06,Self-employed,Personal loan,38400.0,9,90+ DPD,
+177,2025-09,Salaried,Personal loan,64800.0,0,Current,Current
+177,2025-09,Salaried,Personal loan,64800.0,1,Current,Current
+177,2025-09,Salaried,Personal loan,64800.0,2,Current,Current
+177,2025-09,Salaried,Personal loan,64800.0,3,Current,Current
+177,2025-09,Salaried,Personal loan,64800.0,4,Current,1-30 DPD
+177,2025-09,Salaried,Personal loan,64800.0,5,1-30 DPD,Current
+177,2025-09,Salaried,Personal loan,64800.0,6,Current,Current
+177,2025-09,Salaried,Personal loan,64800.0,7,Current,Current
+177,2025-09,Salaried,Personal loan,64800.0,8,Current,Current
+177,2025-09,Salaried,Personal loan,64800.0,9,Current,
+178,2025-02,Salaried,Personal loan,351500.0,0,Current,Current
+178,2025-02,Salaried,Personal loan,351500.0,1,Current,Current
+178,2025-02,Salaried,Personal loan,351500.0,2,Current,Current
+178,2025-02,Salaried,Personal loan,351500.0,3,Current,Current
+178,2025-02,Salaried,Personal loan,351500.0,4,Current,Current
+178,2025-02,Salaried,Personal loan,351500.0,5,Current,Current
+178,2025-02,Salaried,Personal loan,351500.0,6,Current,Current
+178,2025-02,Salaried,Personal loan,351500.0,7,Current,Current
+178,2025-02,Salaried,Personal loan,351500.0,8,Current,Current
+178,2025-02,Salaried,Personal loan,351500.0,9,Current,
+179,2025-11,Self-employed,Credit card,63700.0,0,Current,Current
+179,2025-11,Self-employed,Credit card,63700.0,1,Current,1-30 DPD
+179,2025-11,Self-employed,Credit card,63700.0,2,1-30 DPD,31-60 DPD
+179,2025-11,Self-employed,Credit card,63700.0,3,31-60 DPD,61-90 DPD
+179,2025-11,Self-employed,Credit card,63700.0,4,61-90 DPD,90+ DPD
+179,2025-11,Self-employed,Credit card,63700.0,5,90+ DPD,90+ DPD
+179,2025-11,Self-employed,Credit card,63700.0,6,90+ DPD,90+ DPD
+179,2025-11,Self-employed,Credit card,63700.0,7,90+ DPD,90+ DPD
+179,2025-11,Self-employed,Credit card,63700.0,8,90+ DPD,90+ DPD
+179,2025-11,Self-employed,Credit card,63700.0,9,90+ DPD,
+180,2025-07,Salaried,Personal loan,32800.0,0,Current,Current
+180,2025-07,Salaried,Personal loan,32800.0,1,Current,Current
+180,2025-07,Salaried,Personal loan,32800.0,2,Current,Current
+180,2025-07,Salaried,Personal loan,32800.0,3,Current,Current
+180,2025-07,Salaried,Personal loan,32800.0,4,Current,1-30 DPD
+180,2025-07,Salaried,Personal loan,32800.0,5,1-30 DPD,31-60 DPD
+180,2025-07,Salaried,Personal loan,32800.0,6,31-60 DPD,90+ DPD
+180,2025-07,Salaried,Personal loan,32800.0,7,90+ DPD,90+ DPD
+180,2025-07,Salaried,Personal loan,32800.0,8,90+ DPD,90+ DPD
+180,2025-07,Salaried,Personal loan,32800.0,9,90+ DPD,
+181,2025-12,Salaried,Personal loan,196300.0,0,Current,Current
+181,2025-12,Salaried,Personal loan,196300.0,1,Current,Current
+181,2025-12,Salaried,Personal loan,196300.0,2,Current,Current
+181,2025-12,Salaried,Personal loan,196300.0,3,Current,Current
+181,2025-12,Salaried,Personal loan,196300.0,4,Current,Current
+181,2025-12,Salaried,Personal loan,196300.0,5,Current,Current
+181,2025-12,Salaried,Personal loan,196300.0,6,Current,Current
+181,2025-12,Salaried,Personal loan,196300.0,7,Current,Current
+181,2025-12,Salaried,Personal loan,196300.0,8,Current,Current
+181,2025-12,Salaried,Personal loan,196300.0,9,Current,
+182,2025-02,Salaried,Credit card,128200.0,0,Current,Current
+182,2025-02,Salaried,Credit card,128200.0,1,Current,Current
+182,2025-02,Salaried,Credit card,128200.0,2,Current,Current
+182,2025-02,Salaried,Credit card,128200.0,3,Current,31-60 DPD
+182,2025-02,Salaried,Credit card,128200.0,4,31-60 DPD,61-90 DPD
+182,2025-02,Salaried,Credit card,128200.0,5,61-90 DPD,90+ DPD
+182,2025-02,Salaried,Credit card,128200.0,6,90+ DPD,61-90 DPD
+182,2025-02,Salaried,Credit card,128200.0,7,61-90 DPD,61-90 DPD
+182,2025-02,Salaried,Credit card,128200.0,8,61-90 DPD,90+ DPD
+182,2025-02,Salaried,Credit card,128200.0,9,90+ DPD,
+183,2025-06,Salaried,Credit card,133000.0,0,Current,Current
+183,2025-06,Salaried,Credit card,133000.0,1,Current,Current
+183,2025-06,Salaried,Credit card,133000.0,2,Current,Current
+183,2025-06,Salaried,Credit card,133000.0,3,Current,Current
+183,2025-06,Salaried,Credit card,133000.0,4,Current,Current
+183,2025-06,Salaried,Credit card,133000.0,5,Current,Current
+183,2025-06,Salaried,Credit card,133000.0,6,Current,Current
+183,2025-06,Salaried,Credit card,133000.0,7,Current,Current
+183,2025-06,Salaried,Credit card,133000.0,8,Current,Current
+183,2025-06,Salaried,Credit card,133000.0,9,Current,
+184,2025-09,Self-employed,Consumer durable,98500.0,0,Current,Current
+184,2025-09,Self-employed,Consumer durable,98500.0,1,Current,Current
+184,2025-09,Self-employed,Consumer durable,98500.0,2,Current,Current
+184,2025-09,Self-employed,Consumer durable,98500.0,3,Current,Current
+184,2025-09,Self-employed,Consumer durable,98500.0,4,Current,Current
+184,2025-09,Self-employed,Consumer durable,98500.0,5,Current,Current
+184,2025-09,Self-employed,Consumer durable,98500.0,6,Current,Current
+184,2025-09,Self-employed,Consumer durable,98500.0,7,Current,Current
+184,2025-09,Self-employed,Consumer durable,98500.0,8,Current,Current
+184,2025-09,Self-employed,Consumer durable,98500.0,9,Current,
+185,2025-06,Self-employed,Personal loan,197200.0,0,Current,Current
+185,2025-06,Self-employed,Personal loan,197200.0,1,Current,Current
+185,2025-06,Self-employed,Personal loan,197200.0,2,Current,Current
+185,2025-06,Self-employed,Personal loan,197200.0,3,Current,Current
+185,2025-06,Self-employed,Personal loan,197200.0,4,Current,Current
+185,2025-06,Self-employed,Personal loan,197200.0,5,Current,Current
+185,2025-06,Self-employed,Personal loan,197200.0,6,Current,1-30 DPD
+185,2025-06,Self-employed,Personal loan,197200.0,7,1-30 DPD,1-30 DPD
+185,2025-06,Self-employed,Personal loan,197200.0,8,1-30 DPD,Current
+185,2025-06,Self-employed,Personal loan,197200.0,9,Current,
+186,2025-06,Self-employed,Consumer durable,294900.0,0,Current,Current
+186,2025-06,Self-employed,Consumer durable,294900.0,1,Current,Current
+186,2025-06,Self-employed,Consumer durable,294900.0,2,Current,Current
+186,2025-06,Self-employed,Consumer durable,294900.0,3,Current,Current
+186,2025-06,Self-employed,Consumer durable,294900.0,4,Current,Current
+186,2025-06,Self-employed,Consumer durable,294900.0,5,Current,Current
+186,2025-06,Self-employed,Consumer durable,294900.0,6,Current,Current
+186,2025-06,Self-employed,Consumer durable,294900.0,7,Current,Current
+186,2025-06,Self-employed,Consumer durable,294900.0,8,Current,Current
+186,2025-06,Self-employed,Consumer durable,294900.0,9,Current,
+187,2025-02,Self-employed,Credit card,77700.0,0,Current,1-30 DPD
+187,2025-02,Self-employed,Credit card,77700.0,1,1-30 DPD,Current
+187,2025-02,Self-employed,Credit card,77700.0,2,Current,Current
+187,2025-02,Self-employed,Credit card,77700.0,3,Current,1-30 DPD
+187,2025-02,Self-employed,Credit card,77700.0,4,1-30 DPD,61-90 DPD
+187,2025-02,Self-employed,Credit card,77700.0,5,61-90 DPD,90+ DPD
+187,2025-02,Self-employed,Credit card,77700.0,6,90+ DPD,90+ DPD
+187,2025-02,Self-employed,Credit card,77700.0,7,90+ DPD,90+ DPD
+187,2025-02,Self-employed,Credit card,77700.0,8,90+ DPD,90+ DPD
+187,2025-02,Self-employed,Credit card,77700.0,9,90+ DPD,
+188,2025-05,Salaried,Credit card,164600.0,0,Current,Current
+188,2025-05,Salaried,Credit card,164600.0,1,Current,Current
+188,2025-05,Salaried,Credit card,164600.0,2,Current,Current
+188,2025-05,Salaried,Credit card,164600.0,3,Current,Current
+188,2025-05,Salaried,Credit card,164600.0,4,Current,Current
+188,2025-05,Salaried,Credit card,164600.0,5,Current,Current
+188,2025-05,Salaried,Credit card,164600.0,6,Current,Current
+188,2025-05,Salaried,Credit card,164600.0,7,Current,Current
+188,2025-05,Salaried,Credit card,164600.0,8,Current,Current
+188,2025-05,Salaried,Credit card,164600.0,9,Current,
+189,2025-03,Self-employed,Personal loan,225700.0,0,Current,Current
+189,2025-03,Self-employed,Personal loan,225700.0,1,Current,Current
+189,2025-03,Self-employed,Personal loan,225700.0,2,Current,Current
+189,2025-03,Self-employed,Personal loan,225700.0,3,Current,Current
+189,2025-03,Self-employed,Personal loan,225700.0,4,Current,Current
+189,2025-03,Self-employed,Personal loan,225700.0,5,Current,Current
+189,2025-03,Self-employed,Personal loan,225700.0,6,Current,Current
+189,2025-03,Self-employed,Personal loan,225700.0,7,Current,Current
+189,2025-03,Self-employed,Personal loan,225700.0,8,Current,Current
+189,2025-03,Self-employed,Personal loan,225700.0,9,Current,
+190,2025-04,Self-employed,Credit card,74900.0,0,Current,Current
+190,2025-04,Self-employed,Credit card,74900.0,1,Current,Current
+190,2025-04,Self-employed,Credit card,74900.0,2,Current,Current
+190,2025-04,Self-employed,Credit card,74900.0,3,Current,Current
+190,2025-04,Self-employed,Credit card,74900.0,4,Current,Current
+190,2025-04,Self-employed,Credit card,74900.0,5,Current,1-30 DPD
+190,2025-04,Self-employed,Credit card,74900.0,6,1-30 DPD,31-60 DPD
+190,2025-04,Self-employed,Credit card,74900.0,7,31-60 DPD,31-60 DPD
+190,2025-04,Self-employed,Credit card,74900.0,8,31-60 DPD,31-60 DPD
+190,2025-04,Self-employed,Credit card,74900.0,9,31-60 DPD,
+191,2025-09,Salaried,Personal loan,291000.0,0,Current,Current
+191,2025-09,Salaried,Personal loan,291000.0,1,Current,Current
+191,2025-09,Salaried,Personal loan,291000.0,2,Current,Current
+191,2025-09,Salaried,Personal loan,291000.0,3,Current,Current
+191,2025-09,Salaried,Personal loan,291000.0,4,Current,Current
+191,2025-09,Salaried,Personal loan,291000.0,5,Current,1-30 DPD
+191,2025-09,Salaried,Personal loan,291000.0,6,1-30 DPD,Current
+191,2025-09,Salaried,Personal loan,291000.0,7,Current,Current
+191,2025-09,Salaried,Personal loan,291000.0,8,Current,Current
+191,2025-09,Salaried,Personal loan,291000.0,9,Current,
+192,2025-08,Salaried,Credit card,225200.0,0,Current,Current
+192,2025-08,Salaried,Credit card,225200.0,1,Current,Current
+192,2025-08,Salaried,Credit card,225200.0,2,Current,Current
+192,2025-08,Salaried,Credit card,225200.0,3,Current,Current
+192,2025-08,Salaried,Credit card,225200.0,4,Current,Current
+192,2025-08,Salaried,Credit card,225200.0,5,Current,Current
+192,2025-08,Salaried,Credit card,225200.0,6,Current,Current
+192,2025-08,Salaried,Credit card,225200.0,7,Current,Current
+192,2025-08,Salaried,Credit card,225200.0,8,Current,Current
+192,2025-08,Salaried,Credit card,225200.0,9,Current,
+193,2025-08,Salaried,Credit card,48700.0,0,Current,Current
+193,2025-08,Salaried,Credit card,48700.0,1,Current,Current
+193,2025-08,Salaried,Credit card,48700.0,2,Current,Current
+193,2025-08,Salaried,Credit card,48700.0,3,Current,Current
+193,2025-08,Salaried,Credit card,48700.0,4,Current,Current
+193,2025-08,Salaried,Credit card,48700.0,5,Current,Current
+193,2025-08,Salaried,Credit card,48700.0,6,Current,Current
+193,2025-08,Salaried,Credit card,48700.0,7,Current,Current
+193,2025-08,Salaried,Credit card,48700.0,8,Current,1-30 DPD
+193,2025-08,Salaried,Credit card,48700.0,9,1-30 DPD,
+194,2025-05,Salaried,Personal loan,307700.0,0,Current,Current
+194,2025-05,Salaried,Personal loan,307700.0,1,Current,Current
+194,2025-05,Salaried,Personal loan,307700.0,2,Current,Current
+194,2025-05,Salaried,Personal loan,307700.0,3,Current,1-30 DPD
+194,2025-05,Salaried,Personal loan,307700.0,4,1-30 DPD,Current
+194,2025-05,Salaried,Personal loan,307700.0,5,Current,Current
+194,2025-05,Salaried,Personal loan,307700.0,6,Current,Current
+194,2025-05,Salaried,Personal loan,307700.0,7,Current,Current
+194,2025-05,Salaried,Personal loan,307700.0,8,Current,Current
+194,2025-05,Salaried,Personal loan,307700.0,9,Current,
+195,2025-12,Salaried,Personal loan,50400.0,0,Current,Current
+195,2025-12,Salaried,Personal loan,50400.0,1,Current,Current
+195,2025-12,Salaried,Personal loan,50400.0,2,Current,Current
+195,2025-12,Salaried,Personal loan,50400.0,3,Current,Current
+195,2025-12,Salaried,Personal loan,50400.0,4,Current,Current
+195,2025-12,Salaried,Personal loan,50400.0,5,Current,Current
+195,2025-12,Salaried,Personal loan,50400.0,6,Current,Current
+195,2025-12,Salaried,Personal loan,50400.0,7,Current,Current
+195,2025-12,Salaried,Personal loan,50400.0,8,Current,Current
+195,2025-12,Salaried,Personal loan,50400.0,9,Current,
+196,2025-02,Salaried,Consumer durable,69800.0,0,Current,Current
+196,2025-02,Salaried,Consumer durable,69800.0,1,Current,Current
+196,2025-02,Salaried,Consumer durable,69800.0,2,Current,Current
+196,2025-02,Salaried,Consumer durable,69800.0,3,Current,Current
+196,2025-02,Salaried,Consumer durable,69800.0,4,Current,Current
+196,2025-02,Salaried,Consumer durable,69800.0,5,Current,Current
+196,2025-02,Salaried,Consumer durable,69800.0,6,Current,Current
+196,2025-02,Salaried,Consumer durable,69800.0,7,Current,Current
+196,2025-02,Salaried,Consumer durable,69800.0,8,Current,Current
+196,2025-02,Salaried,Consumer durable,69800.0,9,Current,
+197,2025-05,Salaried,Credit card,170100.0,0,Current,Current
+197,2025-05,Salaried,Credit card,170100.0,1,Current,Current
+197,2025-05,Salaried,Credit card,170100.0,2,Current,Current
+197,2025-05,Salaried,Credit card,170100.0,3,Current,Current
+197,2025-05,Salaried,Credit card,170100.0,4,Current,Current
+197,2025-05,Salaried,Credit card,170100.0,5,Current,1-30 DPD
+197,2025-05,Salaried,Credit card,170100.0,6,1-30 DPD,Current
+197,2025-05,Salaried,Credit card,170100.0,7,Current,Current
+197,2025-05,Salaried,Credit card,170100.0,8,Current,Current
+197,2025-05,Salaried,Credit card,170100.0,9,Current,
+198,2025-02,Salaried,Credit card,214700.0,0,Current,Current
+198,2025-02,Salaried,Credit card,214700.0,1,Current,Current
+198,2025-02,Salaried,Credit card,214700.0,2,Current,Current
+198,2025-02,Salaried,Credit card,214700.0,3,Current,Current
+198,2025-02,Salaried,Credit card,214700.0,4,Current,Current
+198,2025-02,Salaried,Credit card,214700.0,5,Current,Current
+198,2025-02,Salaried,Credit card,214700.0,6,Current,Current
+198,2025-02,Salaried,Credit card,214700.0,7,Current,Current
+198,2025-02,Salaried,Credit card,214700.0,8,Current,Current
+198,2025-02,Salaried,Credit card,214700.0,9,Current,
+199,2025-05,Salaried,Consumer durable,116300.0,0,Current,Current
+199,2025-05,Salaried,Consumer durable,116300.0,1,Current,Current
+199,2025-05,Salaried,Consumer durable,116300.0,2,Current,Current
+199,2025-05,Salaried,Consumer durable,116300.0,3,Current,Current
+199,2025-05,Salaried,Consumer durable,116300.0,4,Current,Current
+199,2025-05,Salaried,Consumer durable,116300.0,5,Current,Current
+199,2025-05,Salaried,Consumer durable,116300.0,6,Current,Current
+199,2025-05,Salaried,Consumer durable,116300.0,7,Current,Current
+199,2025-05,Salaried,Consumer durable,116300.0,8,Current,1-30 DPD
+199,2025-05,Salaried,Consumer durable,116300.0,9,1-30 DPD,
+200,2025-12,Salaried,Personal loan,72400.0,0,Current,Current
+200,2025-12,Salaried,Personal loan,72400.0,1,Current,Current
+200,2025-12,Salaried,Personal loan,72400.0,2,Current,Current
+200,2025-12,Salaried,Personal loan,72400.0,3,Current,Current
+200,2025-12,Salaried,Personal loan,72400.0,4,Current,Current
+200,2025-12,Salaried,Personal loan,72400.0,5,Current,Current
+200,2025-12,Salaried,Personal loan,72400.0,6,Current,Current
+200,2025-12,Salaried,Personal loan,72400.0,7,Current,Current
+200,2025-12,Salaried,Personal loan,72400.0,8,Current,Current
+200,2025-12,Salaried,Personal loan,72400.0,9,Current,
