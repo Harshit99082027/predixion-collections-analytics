@@ -1,0 +1,7 @@
+exception_type,accounts,amount_diff_lakh,pct_of_portfolio
+amount_mismatch,147,6.16,1.71
+missing_in_lender_mis,127,0.0,1.48
+dpd_mismatch,121,0.18,1.41
+missing_in_internal,90,0.0,1.05
+status_mismatch,67,0.0,0.78
+duplicate_in_mis,60,0.04,0.7
