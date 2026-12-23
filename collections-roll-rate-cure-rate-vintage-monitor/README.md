@@ -37,6 +37,12 @@ that panel: roll rates, cure rates, and vintage analysis.
 - H2 2025 vintages reach 90+ DPD faster at the same age: 3.30% ever 90+ by
   MOB 6 on average versus 2.58% for H1 vintages. Equal-age vintage
   comparison separates an underwriting problem from a collections problem.
+- Action scenario (simulated, at observed rates): front-loading hours into
+  1-30 DPD yields 516 expected cures per 1,000 accounts worked versus 69
+  from 61-90 DPD; a separate self-employed playbook targets 223 excess
+  forward rolls versus the salaried rate, and tightening
+  H2 origination review targets 64 excess loans reaching 90+ DPD by MOB 6
+  versus the H1 rate, about Rs 0.86 crore of principal.
 - 90+ DPD is near-absorbing, with 83.4% of accounts still there next month,
   which argues for settlement economics over reminder intensity in that
   bucket.
@@ -60,4 +66,5 @@ or one EMI paid, and whether restructured accounts are excluded."
 - findings.md: full findings with computed numbers.
 - roll_rate_matrix_pct.csv, roll_cure_summary.csv,
   vintage_curve_90plus.csv, product_90plus_summary.csv: summary outputs.
+- action_scenario_summary.csv: quantified action scenarios at observed rates.
 - simulated_loan_panel_sample.csv: 2,000-row extract of the simulated loan-month panel (full 180,000-row panel regenerates when the script runs).

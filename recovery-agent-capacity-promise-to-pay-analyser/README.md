@@ -42,6 +42,13 @@ capacity allocation, or by when and how accounts are worked?
   larger book needs 60, which turns a vague hiring ask into a number tied
   to protecting the kept rate.
 
+- Action scenario (simulated, at observed rates): rebalancing accounts
+  above the 260 cap so overloaded PTPs keep at the 181-260 band rate is
+  worth about 295 extra kept PTPs and about Rs 164.4 lakh recovery with no
+  new hiring; shifting off-prime PTPs into prime windows is worth about
+  136 extra kept PTPs; capping redials at four attempts frees about 201
+  handle hours in the simulated month.
+
 ## How I would explain it in an interview
 "I wanted to test whether recovery is an effort problem or an allocation
 problem, so I simulated agent-level activity with an overload effect and
@@ -60,4 +67,5 @@ recommending it as policy."
 - findings.md: full findings with computed numbers.
 - agent_scorecard.csv, ptp_kept_by_agent_load.csv, attempt_economics.csv,
   ptp_kept_by_contact_hour.csv, bucket_ptp_summary.csv: summary outputs.
+- action_scenario_summary.csv: quantified action scenarios at observed rates.
 - simulated_collections_activity.csv: simulated account-level activity.

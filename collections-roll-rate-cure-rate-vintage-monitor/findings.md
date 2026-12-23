@@ -41,9 +41,21 @@ on book across five DPD buckets.
    intensity, because the monthly cure probability is too small to staff
    against.
 
+## Action scenario (simulated, at observed rates)
+Front-loading agent hours into 1-30 DPD instead of 61-90 DPD is worth
+516 expected cures per 1,000 accounts worked against
+69 at the observed cure rates. A separate self-employed
+playbook targets 223 excess forward rolls from 31-60 DPD
+versus the salaried roll rate over the simulated panel. Tightening H2
+origination review targets 64 excess loans reaching 90+ DPD
+by MOB 6 versus the H1 rate, representing about
+Rs 0.86 crore of principal. These are simulated
+scenario benchmarks at observed rates, not causal uplift claims.
+
 ## Outputs (Power BI-ready flat files)
 - roll_rate_matrix_pct.csv: full bucket-to-bucket transition matrix in percent.
 - roll_cure_summary.csv: cure and roll-forward rates by segment.
 - vintage_curve_90plus.csv: percent ever 90+ DPD by MOB 3, 6, 9 per vintage.
 - product_90plus_summary.csv: product-level 90+ incidence by MOB 9.
+- action_scenario_summary.csv: quantified action scenarios at observed rates.
 - simulated_loan_panel_sample.csv: 2,000-row extract of the simulated loan-month panel (full 180,000-row panel regenerates when the script runs).

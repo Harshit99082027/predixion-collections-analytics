@@ -1,0 +1,6 @@
+scenario,value
+extra_kept_ptps_if_overloaded_at_181_260_kept_rate,295.0
+extra_recovery_lakh_rebalance_scenario,164.4
+extra_kept_ptps_if_offprime_at_prime_kept_rate,136.0
+extra_recovery_lakh_prime_window_scenario,75.8
+handle_hours_freed_capping_redials_at_4_attempts,201.0

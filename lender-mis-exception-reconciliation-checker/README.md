@@ -43,6 +43,13 @@ could act on before a partner review.
   Rs 5,000, where a settlement quote built on the MIS figure becomes a
   customer dispute.
 
+- Action scenario (simulated): fixing the stale Lender C extract to the
+  best lender's exception rate would avoid about 127 exceptions, 21.1% of
+  all exceptions; account-level reconciliation surfaces 217 missing-account
+  breaks a totals comparison can net off; and the bucket-crossing plus
+  over-Rs 5,000 priority queue is 141 accounts, 23.5% of exceptions, to
+  clear before agent allocation.
+
 ## How I would explain it in an interview
 "In an AI collections business the lender MIS is the contract: billing,
 performance reporting, and settlement quotes all read off it. I simulated
@@ -62,4 +69,5 @@ rate by lender file vintage to catch stale extracts early."
 - findings.md: full findings with computed numbers.
 - exception_register.csv: one row per exception with both values shown.
 - exceptions_by_type.csv, exceptions_by_lender.csv: summary outputs.
+- action_scenario_summary.csv: quantified action scenarios.
 - simulated_internal_system.csv, simulated_lender_mis.csv: source files.

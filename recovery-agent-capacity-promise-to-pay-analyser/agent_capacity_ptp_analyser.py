@@ -141,6 +141,33 @@ att = attempts.set_index("attempts")
 total_rec_cr = accounts["recovered_inr"].sum() / 1e7
 top_decile_share = 100 * scorecard.head(6)["recovered_lakh"].sum() / scorecard["recovered_lakh"].sum()
 
+# --- Action scenario (simulated): quantified impact at observed rates ---
+avg_recovered_per_kept = accounts.loc[accounts["ptp_kept"], "recovered_inr"].mean()
+overloaded_ptps = accounts[accounts["ptp_made"] & (accounts["assigned_accounts"] > cap)]
+overloaded_kept_pct = 100 * overloaded_ptps["ptp_kept"].mean()
+rebalance_extra_kept = round(len(overloaded_ptps)
+                             * (lb.loc['181-260'] - overloaded_kept_pct) / 100)
+rebalance_extra_lakh = rebalance_extra_kept * avg_recovered_per_kept / 1e5
+offprime_ptps = accounts[accounts["ptp_made"] & ~prime]
+prime_extra_kept = round(len(offprime_ptps) * (prime_kept - offprime_kept) / 100)
+prime_extra_lakh = prime_extra_kept * avg_recovered_per_kept / 1e5
+late_attempt_accounts = accounts[accounts["attempts"] >= 5]
+extra_attempts_beyond_4 = int((late_attempt_accounts["attempts"] - 4).sum())
+handle_hours_freed = (extra_attempts_beyond_4
+                      * (accounts["handle_minutes"] / accounts["attempts"]).mean() / 60)
+pd.DataFrame([
+    {"scenario": "extra_kept_ptps_if_overloaded_at_181_260_kept_rate",
+     "value": rebalance_extra_kept},
+    {"scenario": "extra_recovery_lakh_rebalance_scenario",
+     "value": round(rebalance_extra_lakh, 1)},
+    {"scenario": "extra_kept_ptps_if_offprime_at_prime_kept_rate",
+     "value": prime_extra_kept},
+    {"scenario": "extra_recovery_lakh_prime_window_scenario",
+     "value": round(prime_extra_lakh, 1)},
+    {"scenario": "handle_hours_freed_capping_redials_at_4_attempts",
+     "value": round(handle_hours_freed)},
+]).to_csv(OUT / "action_scenario_summary.csv", index=False)
+
 findings = f"""# Findings: Recovery Agent Capacity and Promise-to-Pay Analyser
 
 Data note: every number below comes from simulated collections activity
@@ -190,6 +217,19 @@ recovery is Rs {total_rec_cr:.2f} crore and the overall PTP kept rate is
    30% larger portfolio needs {needed_growth}. Hiring to the cap rather
    than to average load is what protects the kept rate as the book grows.
 
+## Action scenario (simulated, at observed rates)
+Rebalancing the {accounts_over_cap:,} accounts above the 260 cap so
+overloaded agents' PTPs keep at the observed 181-260 load-band rate
+({lb.loc['181-260']:.1f}% versus {overloaded_kept_pct:.1f}% actual) is
+worth about {rebalance_extra_kept} extra kept PTPs and about
+Rs {rebalance_extra_lakh:,.1f} lakh of recovery at the average recovery
+per kept PTP, with no new hiring. Shifting off-prime PTPs into the prime
+windows at the observed prime kept rate is worth about
+{prime_extra_kept} extra kept PTPs (about Rs {prime_extra_lakh:,.1f} lakh).
+Capping redials at four attempts and switching channel frees about
+{handle_hours_freed:,.0f} handle hours in the simulated month. These are
+simulated scenario benchmarks at observed rates, not causal uplift claims.
+
 ## Outputs (Power BI-ready flat files)
 - agent_scorecard.csv: assigned load, contact rate, PTP kept rate, recovery
   per handle hour by agent.
@@ -197,6 +237,7 @@ recovery is Rs {total_rec_cr:.2f} crore and the overall PTP kept rate is
 - attempt_economics.csv: contact, PTP, and recovery per account by attempt.
 - ptp_kept_by_contact_hour.csv: kept rate by hour of contact.
 - bucket_ptp_summary.csv: PTP and kept rates by DPD bucket.
+- action_scenario_summary.csv: quantified action scenarios at observed rates.
 - simulated_collections_activity.csv: the simulated account-level activity.
 """
 (OUT / "findings.md").write_text(findings)

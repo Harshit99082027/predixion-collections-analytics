@@ -47,6 +47,19 @@ recovery is Rs 10.35 crore and the overall PTP kept rate is
    30% larger portfolio needs 60. Hiring to the cap rather
    than to average load is what protects the kept rate as the book grows.
 
+## Action scenario (simulated, at observed rates)
+Rebalancing the 1,021 accounts above the 260 cap so
+overloaded agents' PTPs keep at the observed 181-260 load-band rate
+(61.1% versus 41.5% actual) is
+worth about 295 extra kept PTPs and about
+Rs 164.4 lakh of recovery at the average recovery
+per kept PTP, with no new hiring. Shifting off-prime PTPs into the prime
+windows at the observed prime kept rate is worth about
+136 extra kept PTPs (about Rs 75.8 lakh).
+Capping redials at four attempts and switching channel frees about
+201 handle hours in the simulated month. These are
+simulated scenario benchmarks at observed rates, not causal uplift claims.
+
 ## Outputs (Power BI-ready flat files)
 - agent_scorecard.csv: assigned load, contact rate, PTP kept rate, recovery
   per handle hour by agent.
@@ -54,4 +67,5 @@ recovery is Rs 10.35 crore and the overall PTP kept rate is
 - attempt_economics.csv: contact, PTP, and recovery per account by attempt.
 - ptp_kept_by_contact_hour.csv: kept rate by hour of contact.
 - bucket_ptp_summary.csv: PTP and kept rates by DPD bucket.
+- action_scenario_summary.csv: quantified action scenarios at observed rates.
 - simulated_collections_activity.csv: the simulated account-level activity.

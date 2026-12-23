@@ -149,6 +149,23 @@ worst = by_lender.iloc[0]
 best = by_lender.iloc[-1]
 top_type = by_type.iloc[0]
 
+# --- Action scenario (simulated): quantified impact of the fixes ---
+missing_breaks = int(exceptions["exception_type"].str.contains("missing").sum())
+priority_queue = pd.concat([crossing, material_amount]).drop_duplicates("account_id")
+priority_pct = 100 * len(priority_queue) / len(exceptions)
+expected_worst_at_best = worst["accounts"] * best["exception_rate_pct"] / 100
+avoided_exceptions = round(worst["exceptions"] - expected_worst_at_best)
+avoided_pct = 100 * avoided_exceptions / len(exceptions)
+pd.DataFrame([
+    {"scenario": "missing_account_breaks_surfaced", "value": missing_breaks},
+    {"scenario": "priority_queue_accounts_bucket_crossing_or_over_rs5000",
+     "value": len(priority_queue)},
+    {"scenario": "priority_queue_pct_of_exceptions", "value": round(priority_pct, 1)},
+    {"scenario": "exceptions_avoided_if_worst_lender_at_best_rate",
+     "value": avoided_exceptions},
+    {"scenario": "avoided_pct_of_all_exceptions", "value": round(avoided_pct, 1)},
+]).to_csv(OUT / "action_scenario_summary.csv", index=False)
+
 findings = f"""# Findings: Lender MIS Exception and Reconciliation Checker
 
 Data note: every number below comes from simulated files generated in this
@@ -191,10 +208,22 @@ collections system and a lender MIS file across three lenders.
    reconciles at account level with a full outer join instead of comparing
    portfolio totals.
 
+## Action scenario (simulated)
+Account-level reconciliation surfaces {missing_breaks} missing-account
+breaks that a totals comparison can net off. Fixing the worst lender's
+stale extract so it performs at the best lender's exception rate would
+avoid about {avoided_exceptions} exceptions, {avoided_pct:.1f}% of all
+exceptions, with no manual correction. Clearing the priority queue first
+(bucket-crossing DPD breaks plus amount breaks above Rs 5,000) means
+working {len(priority_queue)} accounts, {priority_pct:.1f}% of exceptions,
+before agent allocation and settlement quotes are built on wrong figures.
+These are simulated scenario benchmarks, not measured outcomes.
+
 ## Outputs (Power BI-ready flat files)
 - exception_register.csv: one row per exception account with both values.
 - exceptions_by_type.csv: break counts, portfolio share, amount difference.
 - exceptions_by_lender.csv: exception rate by lender source.
+- action_scenario_summary.csv: quantified action scenarios.
 - simulated_internal_system.csv and simulated_lender_mis.csv: source files.
 """
 (OUT / "findings.md").write_text(findings)

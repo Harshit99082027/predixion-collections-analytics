@@ -40,8 +40,20 @@ collections system and a lender MIS file across three lenders.
    reconciles at account level with a full outer join instead of comparing
    portfolio totals.
 
+## Action scenario (simulated)
+Account-level reconciliation surfaces 217 missing-account
+breaks that a totals comparison can net off. Fixing the worst lender's
+stale extract so it performs at the best lender's exception rate would
+avoid about 127 exceptions, 21.1% of all
+exceptions, with no manual correction. Clearing the priority queue first
+(bucket-crossing DPD breaks plus amount breaks above Rs 5,000) means
+working 141 accounts, 23.5% of exceptions,
+before agent allocation and settlement quotes are built on wrong figures.
+These are simulated scenario benchmarks, not measured outcomes.
+
 ## Outputs (Power BI-ready flat files)
 - exception_register.csv: one row per exception account with both values.
 - exceptions_by_type.csv: break counts, portfolio share, amount difference.
 - exceptions_by_lender.csv: exception rate by lender source.
+- action_scenario_summary.csv: quantified action scenarios.
 - simulated_internal_system.csv and simulated_lender_mis.csv: source files.

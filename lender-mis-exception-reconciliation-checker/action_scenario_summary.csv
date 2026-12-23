@@ -1,0 +1,6 @@
+scenario,value
+missing_account_breaks_surfaced,217.0
+priority_queue_accounts_bucket_crossing_or_over_rs5000,141.0
+priority_queue_pct_of_exceptions,23.5
+exceptions_avoided_if_worst_lender_at_best_rate,127.0
+avoided_pct_of_all_exceptions,21.1

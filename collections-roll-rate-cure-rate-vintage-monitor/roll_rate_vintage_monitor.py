@@ -136,6 +136,32 @@ worst_v = vintage_curve.loc[vintage_curve["pct_90plus_by_mob6"].idxmax()]
 best_v = vintage_curve.loc[vintage_curve["pct_90plus_by_mob6"].idxmin()]
 total_cr = loans["principal_inr"].sum() / 1e7
 
+# --- Action scenario (simulated): quantified impact at observed rates ---
+# Cures expected per 1,000 accounts worked in each bucket, at observed cure rates.
+cures_per_1000_early = round(s.loc['All', 'cure_rate_1_30_to_current_pct'] * 10)
+cures_per_1000_late = round(s.loc['All', 'cure_rate_61_90_to_current_pct'] * 10)
+# Excess self-employed forward rolls from 31-60 DPD versus the salaried rate,
+# over the simulated loan-months observed in that bucket.
+se_31_60 = transitions[(transitions["segment"] == "Self-employed")
+                       & (transitions["bucket"] == "31-60 DPD")]
+excess_se_rolls = round(len(se_31_60) * (
+    s.loc['Self-employed', 'roll_forward_31_60_to_61plus_pct']
+    - s.loc['Salaried', 'roll_forward_31_60_to_61plus_pct']) / 100)
+# Excess H2 loans reaching 90+ DPD by MOB 6 versus the H1 rate, and the
+# principal they represent at the H2 average loan size.
+h2_loans = int(vintage_curve.iloc[6:]["loans"].sum())
+excess_90_loans = round(h2_loans * (h2 - h1) / 100)
+excess_90_principal_cr = (excess_90_loans
+                          * vintage_curve.iloc[6:]["principal_cr_inr"].sum() / h2_loans)
+pd.DataFrame([
+    {"scenario": "cures_per_1000_worked_1_30_dpd", "value": cures_per_1000_early},
+    {"scenario": "cures_per_1000_worked_61_90_dpd", "value": cures_per_1000_late},
+    {"scenario": "excess_self_employed_forward_rolls_vs_salaried_rate",
+     "value": excess_se_rolls},
+    {"scenario": "excess_h2_loans_90plus_by_mob6_vs_h1_rate", "value": excess_90_loans},
+    {"scenario": "excess_h2_principal_cr_inr", "value": round(excess_90_principal_cr, 2)},
+]).to_csv(OUT / "action_scenario_summary.csv", index=False)
+
 findings = f"""# Findings: Collections Roll-Rate and Cure-Rate Vintage Monitor
 
 Data note: every number below comes from simulated loan-level data generated
@@ -179,11 +205,23 @@ on book across five DPD buckets.
    intensity, because the monthly cure probability is too small to staff
    against.
 
+## Action scenario (simulated, at observed rates)
+Front-loading agent hours into 1-30 DPD instead of 61-90 DPD is worth
+{cures_per_1000_early} expected cures per 1,000 accounts worked against
+{cures_per_1000_late} at the observed cure rates. A separate self-employed
+playbook targets {excess_se_rolls} excess forward rolls from 31-60 DPD
+versus the salaried roll rate over the simulated panel. Tightening H2
+origination review targets {excess_90_loans} excess loans reaching 90+ DPD
+by MOB 6 versus the H1 rate, representing about
+Rs {excess_90_principal_cr:.2f} crore of principal. These are simulated
+scenario benchmarks at observed rates, not causal uplift claims.
+
 ## Outputs (Power BI-ready flat files)
 - roll_rate_matrix_pct.csv: full bucket-to-bucket transition matrix in percent.
 - roll_cure_summary.csv: cure and roll-forward rates by segment.
 - vintage_curve_90plus.csv: percent ever 90+ DPD by MOB 3, 6, 9 per vintage.
 - product_90plus_summary.csv: product-level 90+ incidence by MOB 9.
+- action_scenario_summary.csv: quantified action scenarios at observed rates.
 - simulated_loan_panel_sample.csv: 2,000-row extract of the simulated loan-month panel (full 180,000-row panel regenerates when the script runs).
 """
 (OUT / "findings.md").write_text(findings)
